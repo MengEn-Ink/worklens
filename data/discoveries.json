@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:59:23.791637+00:00",
+  "generated_at": "2026-12-04T10:11:36.624674+00:00",
   "candidates": [
     {
       "full_name": "morluto/rea",
@@ -7513,6 +7513,11 @@
       "updated_at": "2026-12-03T17:55:40Z",
       "source": "search:created:>{days_ago:90} topic:ai-agent stars:>100",
       "collected_at": "2026-12-03T17:59:54.033142+00:00",
+      "also_seen_in": [
+        "trending:weekly/all",
+        "trending:weekly/go"
+      ],
+      "relationships": [],
       "first_seen_at": "2026-10-29T01:26:06.513268+00:00"
     },
     {
@@ -9141,6 +9146,44 @@
       "source": "trending:weekly/rust",
       "collected_at": "2026-12-03T18:01:29.944059+00:00",
       "first_seen_at": "2026-11-16T18:16:50.356118+00:00"
+    },
+    {
+      "full_name": "chrisryugj/kordoc",
+      "html_url": "https://github.com/chrisryugj/kordoc",
+      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+      "topics": [
+        "cli",
+        "document-conversion",
+        "document-parser",
+        "docx",
+        "hancom",
+        "hwp",
+        "hwp-parser",
+        "hwpx",
+        "korean",
+        "llm",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "ocr",
+        "office",
+        "parser",
+        "pdf",
+        "pdf-to-markdown",
+        "rag",
+        "xlsx"
+      ],
+      "language": "TypeScript",
+      "stars": 3224,
+      "forks": 560,
+      "open_issues": 4,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-04T02:07:35Z",
+      "updated_at": "2026-12-04T07:44:40Z",
+      "source": "trending:daily/typescript",
+      "collected_at": "2026-12-04T10:11:37.423656+00:00",
+      "first_seen_at": "2026-12-04T10:11:36.624674+00:00"
     },
     {
       "full_name": "HolyArrs/HolyArrs",
@@ -14462,177 +14505,207 @@
   "source_status": {
     "repository:wuyoscar/AISafetyHot-Hub": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "repository:DIYgod/RSSHub": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "repository:mshibanami/GitHubTrendingRSS": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "repository:CodeSigils/skill-discovery": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "repository:VoltAgent/awesome-agent-skills": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "profile:MengEn-Ink:owned": {
       "ok": true,
       "count": 30,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "profile:MengEn-Ink:starred": {
       "ok": true,
       "count": 64,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:agent-skills stars:>50 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:github-pages stars:>100 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:design-system stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:developer-tools stars:>500 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:ai-agent stars:>500 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:created:>{days_ago:30} stars:>300": {
       "ok": true,
       "count": 30,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:created:>{days_ago:90} topic:ai-agent stars:>100": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:claude-code stars:>50 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:rag stars:>300 archived:false pushed:>{days_ago:30}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:prompt-engineering stars:>300 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:workflow-automation stars:>300 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:shadcn-ui stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:react-components stars:>500 archived:false pushed:>{days_ago:60}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:rss stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-03T17:59:23.791637+00:00"
     },
     "trending:daily/all": {
       "ok": true,
       "count": 16,
       "listed": 16,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:weekly/all": {
       "ok": true,
-      "count": 15,
-      "listed": 15,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "count": 16,
+      "listed": 16,
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:daily/python": {
       "ok": true,
       "count": 24,
       "listed": 24,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:daily/typescript": {
       "ok": true,
-      "count": 18,
-      "listed": 18,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "count": 19,
+      "listed": 19,
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:weekly/python": {
       "ok": true,
       "count": 15,
       "listed": 15,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:weekly/typescript": {
       "ok": true,
       "count": 19,
       "listed": 19,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:weekly/go": {
       "ok": true,
-      "count": 14,
-      "listed": 14,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "count": 15,
+      "listed": 15,
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "trending:weekly/rust": {
       "ok": true,
       "count": 7,
       "listed": 7,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00"
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00"
     },
     "mention:ai-news": {
       "ok": true,
       "count": 2,
       "listed": 6,
-      "fetched_at": "2026-12-03T17:59:23.791637+00:00",
+      "fetched_at": "2026-12-04T10:11:36.624674+00:00",
       "skipped": 4
     }
   },
