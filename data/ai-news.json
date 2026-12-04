@@ -1,6 +1,110 @@
 {
-  "generated_at": "2026-12-04T10:12:22.659816+00:00",
+  "generated_at": "2026-12-04T20:41:26.170405+00:00",
   "items": [
+    {
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+      "published_at": "2026-12-04T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2026-139934",
+        "aliases": [
+          "CVE-2026-139934"
+        ],
+        "vendor": "Microsoft",
+        "product": "Azure API Management (APIM)",
+        "due_date": "2026-12-07",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
+      "published_at": "2026-12-04T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2026-80325",
+        "aliases": [
+          "CVE-2026-80325"
+        ],
+        "vendor": "Ping Identity",
+        "product": "PingIDM",
+        "due_date": "2026-12-07",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+      "published_at": "2026-12-04T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2026-80326",
+        "aliases": [
+          "CVE-2026-80326"
+        ],
+        "vendor": "Ping Identity",
+        "product": "PingIDM",
+        "due_date": "2026-12-07",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
+      "published_at": "2026-12-03T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2026-87887",
+        "aliases": [
+          "CVE-2026-87887"
+        ],
+        "vendor": "Acronis",
+        "product": "Acronis Backup",
+        "due_date": "2026-12-17",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
     {
       "title": "vite 安全公告 GHSA-qppr-rxr4-jjq2",
       "url": "https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2",
@@ -542,110 +646,6 @@
         "vendor": "N-able",
         "product": "MailAssure",
         "due_date": "2026-11-26",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129448",
-      "published_at": "2026-11-20T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-129448",
-        "aliases": [
-          "CVE-2026-129448"
-        ],
-        "vendor": "Apache",
-        "product": "Roller",
-        "due_date": "2026-11-23",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123890",
-      "published_at": "2026-11-20T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-123890",
-        "aliases": [
-          "CVE-2026-123890"
-        ],
-        "vendor": "Broadcom",
-        "product": "VMware vCenter",
-        "due_date": "2026-11-23",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-42884",
-      "published_at": "2026-11-20T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2025-42884",
-        "aliases": [
-          "CVE-2025-42884"
-        ],
-        "vendor": "SAP",
-        "product": "NetWeaver",
-        "due_date": "2026-11-23",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76466",
-      "published_at": "2026-11-20T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-76466",
-        "aliases": [
-          "CVE-2026-76466"
-        ],
-        "vendor": "Cisco",
-        "product": "Expressway Series",
-        "due_date": "2026-11-23",
         "known_ransomware": "Unknown"
       },
       "also_seen_in": []
@@ -1662,6 +1662,82 @@
       "also_seen_in": []
     },
     {
+      "title": "langchain-core==1.9.0",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+      "published_at": "2026-12-04T20:27:17Z",
+      "site_name": "GitHub Releases",
+      "source": [
+        "GitHub Releases · LangChain"
+      ],
+      "category": "release",
+      "priority": "P1",
+      "tags": [
+        "agent",
+        "python"
+      ],
+      "metadata": {
+        "repository": "langchain-ai/langchain",
+        "release": "langchain-core==1.9.0"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "published_at": "2026-12-04T17:49:23Z",
+      "site_name": "NVIDIA Developer",
+      "source": [
+        "NVIDIA Developer Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00Z",
+      "site_name": "OpenAI",
+      "source": [
+        "OpenAI News"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+      "published_at": "2026-12-04T16:00:00Z",
+      "site_name": "NVIDIA Developer",
+      "source": [
+        "NVIDIA Developer Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "published_at": "2026-12-04T15:47:36Z",
+      "site_name": "AWS Machine Learning",
+      "source": [
+        "AWS Machine Learning Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
       "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
       "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
       "published_at": "2026-12-03T18:00:00Z",
@@ -1730,26 +1806,6 @@
       "also_seen_in": []
     },
     {
-      "title": "langchain-core==1.9.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
-      "published_at": "2026-12-03T16:25:41Z",
-      "site_name": "GitHub Releases",
-      "source": [
-        "GitHub Releases · LangChain"
-      ],
-      "category": "release",
-      "priority": "P1",
-      "tags": [
-        "agent",
-        "python"
-      ],
-      "metadata": {
-        "repository": "langchain-ai/langchain",
-        "release": "langchain-core==1.9.0"
-      },
-      "also_seen_in": []
-    },
-    {
       "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
       "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
       "published_at": "2026-12-03T15:00:00Z",
@@ -1767,6 +1823,34 @@
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
       "published_at": "2026-12-03T14:00:00Z",
+      "site_name": "OpenAI",
+      "source": [
+        "OpenAI News"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00Z",
+      "site_name": "OpenAI",
+      "source": [
+        "OpenAI News"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published_at": "2026-12-03T08:00:00Z",
       "site_name": "OpenAI",
       "source": [
         "OpenAI News"
@@ -1967,8 +2051,8 @@
       "also_seen_in": []
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
       "published_at": "2026-12-02T00:00:00Z",
       "site_name": "OpenAI",
       "source": [
@@ -1981,8 +2065,8 @@
       "also_seen_in": []
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "published_at": "2026-12-02T00:00:00Z",
       "site_name": "OpenAI",
       "source": [
@@ -2469,8 +2553,8 @@
       "also_seen_in": []
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "published_at": "2026-11-24T00:00:00Z",
       "site_name": "OpenAI",
       "source": [
@@ -2497,8 +2581,8 @@
       "also_seen_in": []
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "published_at": "2026-11-24T00:00:00Z",
       "site_name": "OpenAI",
       "source": [
@@ -3066,20 +3150,6 @@
       "also_seen_in": []
     },
     {
-      "title": "Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach",
-      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach",
-      "published_at": "2026-11-19T18:48:55Z",
-      "site_name": "AWS Machine Learning",
-      "source": [
-        "AWS Machine Learning Blog"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
       "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
       "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition",
       "published_at": "2026-11-19T17:00:00Z",
@@ -3150,20 +3220,6 @@
       "also_seen_in": []
     },
     {
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "published_at": "2026-11-19T00:00:00Z",
-      "site_name": "OpenAI",
-      "source": [
-        "OpenAI News"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
       "title": "Explore the Codex Security Plugin",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "published_at": "2026-11-19T00:00:00Z",
@@ -3180,6 +3236,20 @@
     {
       "title": "See PR scans in action",
       "url": "https://openai.com/business/learn/pr-scans-demo",
+      "published_at": "2026-11-19T00:00:00Z",
+      "site_name": "OpenAI",
+      "source": [
+        "OpenAI News"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "published_at": "2026-11-19T00:00:00Z",
       "site_name": "OpenAI",
       "source": [
@@ -3514,34 +3584,6 @@
       "also_seen_in": []
     },
     {
-      "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
-      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0",
-      "published_at": "2026-11-16T16:00:00Z",
-      "site_name": "NVIDIA Developer",
-      "source": [
-        "NVIDIA Developer Blog"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
-      "title": "NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1",
-      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1",
-      "published_at": "2026-11-16T16:00:00Z",
-      "site_name": "NVIDIA Developer",
-      "source": [
-        "NVIDIA Developer Blog"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
       "title": "Science at the Frontier: How scientists use ChatGPT",
       "url": "https://openai.com/index/science-at-the-frontier",
       "published_at": "2026-11-16T12:00:00Z",
@@ -3598,48 +3640,6 @@
       "also_seen_in": []
     },
     {
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "published_at": "2026-11-16T06:00:00Z",
-      "site_name": "OpenAI",
-      "source": [
-        "OpenAI News"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "published_at": "2026-11-16T06:00:00Z",
-      "site_name": "OpenAI",
-      "source": [
-        "OpenAI News"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
-      "title": "The King’s Trust and OpenAI launch £1m partnership",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "published_at": "2026-11-16T00:00:00Z",
-      "site_name": "OpenAI",
-      "source": [
-        "OpenAI News"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
       "title": "Kitesurf is now open source",
       "url": "https://blog.cloudflare.com/kitesurf-open-source",
       "published_at": "2026-11-13T20:20:21Z",
@@ -3685,138 +3685,124 @@
   "source_status": {
     "AI News Aggregator": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 50,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "GitHub Releases · LangChain": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 10,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "GitHub Releases · OpenAI Python": {
       "ok": true,
       "cached": true,
+      "not_modified": true,
       "count": 10,
       "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "Hacker News": {
       "ok": true,
-      "cached": true,
-      "count": 1,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "cached": false,
+      "not_modified": false,
+      "count": 3,
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "Lobsters": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 25,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "OpenAI News": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 50,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "Google Developers Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 20,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "AWS Machine Learning Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 20,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "NVIDIA Developer Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 30,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "Cloudflare AI": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 20,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "GitHub Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 10,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "Stack Overflow Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 40,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "OSV.dev": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 30,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     },
     "CISA KEV": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 35,
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00"
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00"
     }
   },
   "source_cache": {
     "AI News Aggregator": {
       "items": [
         {
-          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-          "url": "https://www.qbitai.com/2026/12/514522.html",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "TopHub",
-          "source": [
-            "量子位 · 每日最新"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-          "url": "https://www.qbitai.com/2026/12/514404.html",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "TopHub",
-          "source": [
-            "量子位 · 每日最新"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
-          "url": "https://www.aibase.com/news/32695",
-          "published_at": "2026-12-03T09:35:00.804000Z",
+          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
+          "url": "https://www.aibase.com/news/32719",
+          "published_at": "2026-12-04T16:30:57.283000Z",
           "site_name": "AIbase",
           "source": [
             "AIbase"
@@ -3828,194 +3814,12 @@
           "also_seen_in": []
         },
         {
-          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
-          "url": "https://www.aibase.com/news/32691",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "url": "https://www.aibase.com/news/32690",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
-          "url": "https://www.aibase.com/news/32689",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
-          "url": "https://www.aibase.com/news/32688",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
-          "url": "https://www.aibase.com/news/32687",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
-          "url": "https://www.aibase.com/news/32686",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
-          "url": "https://www.aibase.com/news/32685",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
-          "url": "https://www.aibase.com/news/32684",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-          "url": "https://www.aibase.com/news/32682",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
-          "url": "https://www.aibase.com/news/32680",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
-          "url": "https://www.aibase.com/news/32679",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
-          "url": "https://www.aibase.com/news/32678",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "url": "https://www.aibase.com/news/32677",
-          "published_at": "2026-12-03T09:35:00.804000Z",
-          "site_name": "AIbase",
-          "source": [
-            "AIbase"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Ezra Klein 谈 AI、基础设施与丰裕",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
-          "published_at": "2026-12-03T09:18:43.441000Z",
+          "title": "Show HN: 我们将 1 篇文章输入 8 款 AI 信息图工具——原始输出",
+          "url": "https://www.summagraph.com/best-ai-infographic-generators",
+          "published_at": "2026-12-04T16:13:36.546000Z",
           "site_name": "Buzzing",
           "source": [
-            "www.bloomberg.com"
+            "www.summagraph.com"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4024,12 +3828,12 @@
           "also_seen_in": []
         },
         {
-          "title": "Rook for Agent Assurance - 在各种工作流、工具和操作中测试你的 AI 智能体",
-          "url": "https://www.producthunt.com/r/XVJLYEV7VRNYC7",
-          "published_at": "2026-12-03T09:18:43.324000Z",
+          "title": "Show HN: Clankergram 为你的智能体和脚本提供推送通知",
+          "url": "https://clankergram.pixelbrite.site/",
+          "published_at": "2026-12-04T16:13:36.400000Z",
           "site_name": "Buzzing",
           "source": [
-            "www.producthunt.com"
+            "clankergram.pixelbrite.site"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4038,23 +3842,9 @@
           "also_seen_in": []
         },
         {
-          "title": "Show HN: AgentProof——Claude Code 和 MCP 智能体的飞行记录仪",
-          "url": "https://agentproofchain.com/claude",
-          "published_at": "2026-12-03T09:18:43.145000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "agentproofchain.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "AI出来四年了",
-          "url": "https://juejin.cn/post/7713843443391086602",
-          "published_at": "2026-12-03T09:14:18.714000Z",
+          "title": "我把本地大模型塞进一台 12G 显存的笔记本，顺手把 localhost 焊死了",
+          "url": "https://juejin.cn/post/7714236869894078515",
+          "published_at": "2026-12-04T16:05:54.432000Z",
           "site_name": "NewsNow",
           "source": [
             "juejin"
@@ -4066,9 +3856,9 @@
           "also_seen_in": []
         },
         {
-          "title": "别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！",
-          "url": "https://juejin.cn/post/7713831803769585679",
-          "published_at": "2026-12-03T09:14:18.714000Z",
+          "title": "我用 AI 把划词翻译软件 PopClip 给开源了",
+          "url": "https://juejin.cn/post/7714683461169414163",
+          "published_at": "2026-12-04T16:05:54.432000Z",
           "site_name": "NewsNow",
           "source": [
             "juejin"
@@ -4080,9 +3870,9 @@
           "also_seen_in": []
         },
         {
-          "title": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw",
-          "url": "https://juejin.cn/post/7713899631357706250",
-          "published_at": "2026-12-03T09:14:18.714000Z",
+          "title": "一句话生成整套博客主题：我用 LangGraph 组了个 AI 装修队，自带质检和返工",
+          "url": "https://juejin.cn/post/7714236869894537267",
+          "published_at": "2026-12-04T16:05:54.432000Z",
           "site_name": "NewsNow",
           "source": [
             "juejin"
@@ -4094,9 +3884,9 @@
           "also_seen_in": []
         },
         {
-          "title": "GitHub 热榜上手｜T3 Code：手机远程操控 7 款 AI 编程 Agent",
-          "url": "https://juejin.cn/post/7713843443391594506",
-          "published_at": "2026-12-03T09:14:18.714000Z",
+          "title": "当 AI 开始写 UI，我们缺的不是模型，是\"设计词汇\"",
+          "url": "https://juejin.cn/post/7714718621202038834",
+          "published_at": "2026-12-04T16:05:54.432000Z",
           "site_name": "NewsNow",
           "source": [
             "juejin"
@@ -4108,12 +3898,12 @@
           "also_seen_in": []
         },
         {
-          "title": "Task Force Realizing AI's Promise for All Americans",
-          "url": "https://news.ycombinator.com/item?id=50742821",
-          "published_at": "2026-12-03T08:58:41Z",
+          "title": "AI时代的CI/CD：准入准出Agent的工程实现与演进｜得物技术",
+          "url": "https://juejin.cn/post/7714627809889615926",
+          "published_at": "2026-12-04T16:05:54.432000Z",
           "site_name": "NewsNow",
           "source": [
-            "hackernews"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4122,12 +3912,12 @@
           "also_seen_in": []
         },
         {
-          "title": "“不要忽视这一点”——随着 AI 发展，科技巨头警告全球采用先进加密技术",
-          "url": "https://reut.rs/4B9BZeH",
-          "published_at": "2026-12-03T08:46:38.339000Z",
-          "site_name": "Buzzing",
+          "title": "别急着上框架：300 行写一个生产可用的 Agent 循环",
+          "url": "https://juejin.cn/post/7714609501160128562",
+          "published_at": "2026-12-04T16:05:54.432000Z",
+          "site_name": "NewsNow",
           "source": [
-            "reut.rs"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4136,12 +3926,12 @@
           "also_seen_in": []
         },
         {
-          "title": "我的只读 AI 代理几秒钟就找到了 3 个 AWS 根本原因。随后我明白了它为什么从未出错。",
-          "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
-          "published_at": "2026-12-03T08:46:38.332000Z",
-          "site_name": "Buzzing",
+          "title": "Agent 上下文原理：为什么“记住”比“推理”更难",
+          "url": "https://juejin.cn/post/7714536746366337064",
+          "published_at": "2026-12-04T16:05:54.432000Z",
+          "site_name": "NewsNow",
           "source": [
-            "dev.to"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4150,12 +3940,12 @@
           "also_seen_in": []
         },
         {
-          "title": "Anthropic、Apple 联手呼吁因应 AI 威胁全面改革加密技术",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
-          "published_at": "2026-12-03T08:30:51.450000Z",
-          "site_name": "Buzzing",
+          "title": "AI Coding Agent评测01 - 基础代码都会写，但效率和Token消耗差距巨大",
+          "url": "https://juejin.cn/post/7714534179580837922",
+          "published_at": "2026-12-04T16:05:54.432000Z",
+          "site_name": "NewsNow",
           "source": [
-            "www.bloomberg.com"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4164,12 +3954,12 @@
           "also_seen_in": []
         },
         {
-          "title": "Sakana AI 首席执行官称现在是构建日本模型的“完美时机”",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
-          "published_at": "2026-12-03T08:30:51.406000Z",
-          "site_name": "Buzzing",
+          "title": "别再一张张截图拼效果图了，让 AI 自己做高保真 UI 流程图",
+          "url": "https://juejin.cn/post/7714503123013140534",
+          "published_at": "2026-12-04T16:05:54.432000Z",
+          "site_name": "NewsNow",
           "source": [
-            "www.bloomberg.com"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4178,23 +3968,9 @@
           "also_seen_in": []
         },
         {
-          "title": "Cloudflare 这个 CEO 说的话很吓人啊。\r\n\r\n他暗示有可能 RSA-2048 和椭圆曲线加密（ECC）都不安全。\r\n\r\n今天早上，亚马逊、苹果、Cloudflare、谷歌、微软、OpenAI、甲...",
-          "url": "https://x.com/op7418/status/2128403912172753192",
-          "published_at": "2026-12-03T08:20:11Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "歸藏(guizang.ai)(@op7418)"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Anatomy of an AI Kill Chain",
-          "url": "https://ai-killchain.airwars.org/",
-          "published_at": "2026-12-03T08:18:38Z",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "published_at": "2026-12-04T16:00:11Z",
           "site_name": "Zeli",
           "source": [
             "Hacker News · 24h最热"
@@ -4206,205 +3982,9 @@
           "also_seen_in": []
         },
         {
-          "title": "Anatomy of an AI Kill Chain",
-          "url": "https://news.ycombinator.com/item?id=50742477",
-          "published_at": "2026-12-03T08:18:38Z",
-          "site_name": "NewsNow",
-          "source": [
-            "hackernews"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "“不要忽视这一点。不要低估它。”科技巨头发布紧急 AI 加密警告 - Axios",
-          "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
-          "published_at": "2026-12-03T08:14:41.218000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.axios.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "家长提起诉讼，寻求阻止谷歌的 AI 工具进入学校系统 - Fox Business",
-          "url": "https://www.foxbusiness.com/technology/parents-file-lawsuit-seeking-block-googles-ai-tools-school-systems",
-          "published_at": "2026-12-03T08:14:41.214000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.foxbusiness.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "AI密码学突破引发人们对比特币末日的担忧 - WSJ",
-          "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
-          "published_at": "2026-12-03T08:14:41.211000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.wsj.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "RecPix - 你的 AI 智能体录制并编辑产品教程",
-          "url": "https://www.producthunt.com/r/KVKI3VSEXGJU6F",
-          "published_at": "2026-12-03T08:14:41.197000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.producthunt.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-          "url": "https://www.ifanr.com/1698121",
-          "published_at": "2026-12-03T08:05:08Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "爱范儿"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "比黎曼猜想更轰动？！OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」",
-          "url": "https://aiera.com.cn/asi-post.html?id=126395",
-          "published_at": "2026-12-03T08:04:27Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "刚刚，OpenAI全新GPT-6.2登场！",
-          "url": "https://aiera.com.cn/asi-post.html?id=126375",
-          "published_at": "2026-12-03T08:04:08Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "双杀GPT-Live！中国语音交互AI冲进AA榜单前列，清华团队新作",
-          "url": "https://aiera.com.cn/asi-post.html?id=126357",
-          "published_at": "2026-12-03T08:03:46Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "96岁巴菲特陨落！他说AI像核武器，却在临终前重仓谷歌苹果",
-          "url": "https://aiera.com.cn/asi-post.html?id=126343",
-          "published_at": "2026-12-03T08:03:29Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "阿里重磅祭出QBot，一键拉起整支AI团队！一群AI自主接力干活",
-          "url": "https://aiera.com.cn/asi-post.html?id=126330",
-          "published_at": "2026-12-03T08:03:08Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "破解iPhone的天才黑客亲口认输！190天前，他还断言AI不会编程",
-          "url": "https://aiera.com.cn/asi-post.html?id=126293",
-          "published_at": "2026-12-03T08:02:27Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "成功率仅26%！从屏幕到机器人，Agent从上下文中学会新规则了吗？",
-          "url": "https://aiera.com.cn/asi-post.html?id=126216",
-          "published_at": "2026-12-03T08:00:36Z",
-          "site_name": "新智元",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "吴恩达老师与 Rohit Prsad 的 DeepLearning AI 免费课程「Agent Harness Engineering」\r\n\r\n@DeepLearningAI 上线免费初级短课「Agent...",
-          "url": "https://x.com/shao__meng/status/2128398670156673493",
-          "published_at": "2026-12-03T07:59:21Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "meng shao(@shao__meng)"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "高风险AI融资引发市场外溢后，中国发出警告",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-          "published_at": "2026-12-03T07:42:32.328000Z",
+          "title": "查尔斯国王召集 Nvidia 和 Anthropic，推动制定 AI 防护规则",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
+          "published_at": "2026-12-04T15:57:43.991000Z",
           "site_name": "Buzzing",
           "source": [
             "www.bloomberg.com"
@@ -4416,29 +3996,12 @@
           "also_seen_in": []
         },
         {
-          "title": "Agent Harnesses 需要它们的 eBPF",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
-          "published_at": "2026-12-03T07:42:31.905000Z",
+          "title": "今日股市：OpenAI 增速放缓引发纳斯达克下跌；就业报告公布后收益率回落——实时更新 - WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026",
+          "published_at": "2026-12-04T15:57:43.450000Z",
           "site_name": "Buzzing",
           "source": [
-            "ut-infraai.github.io",
-            "Hacker News · 24h最热"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": [
-            "Hacker News · 24h最热"
-          ]
-        },
-        {
-          "title": "Anthropic 团队负责 Claude 发布的 Dan Fein，用一条提示词把反复出现的修改意见写成可验证的 Skill，让 Claude 从日常批注里学会品味\r\n\r\n@dfeinition 把这套...",
-          "url": "https://x.com/shao__meng/status/2128393948716757441",
-          "published_at": "2026-12-03T07:40:35Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "meng shao(@shao__meng)"
+            "www.wsj.com"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4447,37 +4010,9 @@
           "also_seen_in": []
         },
         {
-          "title": "AI Coding 软件AMP的官网设计太有意思了！\r\n\r\n点左下角有个小人，竟然能演奏吉他。\r\n\r\n虽然是无卵用的情绪设计，但确实能不经意间吸引用户。",
-          "url": "https://x.com/vista8/status/2128391279692452265",
-          "published_at": "2026-12-03T07:29:59Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "向阳乔木(@vista8)"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "交给 AI 吧，我们这种个人用户，防护已经拉得很满，真的被破解也无所屌谓了。",
-          "url": "https://x.com/geekbb/status/2128388352470863912",
-          "published_at": "2026-12-03T07:18:21Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "Geek(@geekbb)"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Amazon AWS 首席执行官 Matt Garman 表示，AI 资源紧缺问题正在加剧：需求远远超过供应 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUtlbEtuZFF1bVJPZUc1c1hWLXcwLUI0WExfdjVfVEs2aENHQUtHaG1ZZ0dMcGMwSDlpeHV4RzhpdEtBOG93X1FXN1NuOV9iZmFKM3Y4emV2MHZaYWRYZzlsd01IRUZCdklpWFhuWk0zVXVfdGQwenFTb2JVQkVDLTZfcExXY1gtZG1sb0J3Y2JVb1VZaXJaM2JQdFdEMk04QjJWZHFQMlZpeWRRNTZMQlE0YTFiaGR3OTMya3ltSWtjSTJDMjd0aDRtWnB0TVBkUFNjTFNhd2QySGpOTkN6bjlUbXE",
-          "published_at": "2026-12-03T07:11:34.365000Z",
+          "title": "AI交易再度引发不安，Nvidia股价下跌 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0",
+          "published_at": "2026-12-04T15:57:43.447000Z",
           "site_name": "Buzzing",
           "source": [
             "news.google.com"
@@ -4487,16 +4022,518 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
+        },
+        {
+          "title": "Google Search Console AI Insights - 追踪你的网站在 Google AI 搜索中的可见度",
+          "url": "https://www.producthunt.com/r/KTSDAGATLETPBT",
+          "published_at": "2026-12-04T15:57:43.429000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.producthunt.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Show HN: MCP Console – 面向智能体的沙箱化多语言 REPL",
+          "url": "https://github.com/posit-dev/mcp-console",
+          "published_at": "2026-12-04T15:57:42.656000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "github.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
+          "url": "https://www.aibase.com/news/32717",
+          "published_at": "2026-12-04T15:54:57.283000Z",
+          "site_name": "AIbase",
+          "source": [
+            "AIbase"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "播客：参议员谴责黄仁勋，警告AI加密风险并批评天主教会",
+          "url": "https://reut.rs/4lvDcbH",
+          "published_at": "2026-12-04T15:41:45.611000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "reut.rs"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "量子计算担忧和 AI 抛售潮冲击加密货币，比特币跌至 50,000 美元 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-50-000-quantum-123600191.html",
+          "published_at": "2026-12-04T15:41:45.556000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "finance.yahoo.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Check out this week’s recap ⬇️\r\n\r\n— CellGemma is our new open model that predicts how human cells reac...",
+          "url": "https://x.com/GoogleAI/status/2128874428620505359",
+          "published_at": "2026-12-04T15:29:51Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "Google AI(@GoogleAI)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "AI交易担忧再起，英伟达股价下跌",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-stock-drops-amid-renewed-ai-trade-jitters-145428155.html",
+          "published_at": "2026-12-04T15:25:45.202000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "finance.yahoo.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Show HN: BCL v3.5 – 确定性 AI 上下文与 Merkle 账本（1.93 毫秒延迟）",
+          "url": "https://www.starkaiindustry.com/bcl-details.html",
+          "published_at": "2026-12-04T15:25:44.394000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.starkaiindustry.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "从全球监管到“杀伤开关”：世界可能遏制 AI 的五种方式",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+          "published_at": "2026-12-04T15:09:42.254000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.theguardian.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Show HN: Formal——由 Lean 4 提供支持的代码智能体属性检查器",
+          "url": "https://yamafaktory.github.io/formal",
+          "published_at": "2026-12-04T15:09:42.079000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "yamafaktory.github.io"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": ".@clay's Head of AI @jeffbarg on how they read traces with hundreds of tool calls.\r\n\r\n⏯️ YouTube: http...",
+          "url": "https://x.com/LangChain/status/2128867547340579092",
+          "published_at": "2026-12-04T15:02:30Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "LangChain(@LangChainAI)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "高盛看多，瑞银称AI引发抛售后现在应买入该股",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
+          "published_at": "2026-12-04T14:53:52.937000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.bloomberg.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "published_at": "2026-12-04T14:37:40.361000Z",
+          "site_name": "TechURLs",
+          "source": [
+            "Hacker News",
+            "www.reddit.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": [
+            "www.reddit.com"
+          ]
+        },
+        {
+          "title": "“他们都在试图比对方更聪明”：AI如何扭曲求职者和招聘人员的就业市场",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+          "published_at": "2026-12-04T14:21:50.200000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.theguardian.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "今日股市：OpenAI 报告再度引发对 AI 的担忧，疲软的就业报告令人意外，道指、标普 500 指数和纳斯达克走势不一 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "published_at": "2026-12-04T14:21:50.189000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "finance.yahoo.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "AI 托尔斯泰不希望你使用 AI",
+          "url": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660",
+          "published_at": "2026-12-04T14:05:35.329000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.theatlantic.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "AI Models Just Solved This Impossible Problem",
+          "url": "https://www.youtube.com/shorts/NCLFx6cEHbI",
+          "published_at": "2026-12-04T14:00:17Z",
+          "site_name": "YouTube",
+          "source": [
+            "Lenny's Podcast"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "url": "https://news.ycombinator.com/item?id=50760716",
+          "published_at": "2026-12-04T13:52:04Z",
+          "site_name": "NewsNow",
+          "source": [
+            "hackernews"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "我开发了一个 VS Code 扩展，利用免费聊天机器人取代付费 AI 编程代理",
+          "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+          "published_at": "2026-12-04T13:49:36.860000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "dev.to"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "url": "https://news.ycombinator.com/item?id=50760520",
+          "published_at": "2026-12-04T13:35:38Z",
+          "site_name": "NewsNow",
+          "source": [
+            "hackernews"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "为什么仅靠 AI 无法消除科学领域的语言不平等",
+          "url": "https://www.nature.com/articles/d41586-026-03959-3",
+          "published_at": "2026-12-04T13:33:37.725000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.nature.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "DoorDash称黑客利用AI获取了客户的配送地址",
+          "url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
+          "published_at": "2026-12-04T13:17:30.489000Z",
+          "site_name": "TechURLs",
+          "source": [
+            "Business Insider",
+            "www.businessinsider.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": [
+            "www.businessinsider.com"
+          ]
+        },
+        {
+          "title": "研究人员利用 AI 模拟家庭对洪水风险的决策",
+          "url": "https://phys.org/news/2026-12-ai-simulate-household-decisions.html",
+          "published_at": "2026-12-04T13:02:15.323000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "phys.org"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Ask HN: 你们正在开发哪些非 AI 产品？",
+          "url": "https://news.ycombinator.com/item?id=50760079",
+          "published_at": "2026-12-04T13:02:14.602000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "news.ycombinator.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "买了Mac Studio，用于解决渲染卡点\r\n最近深度找方案优化了一遍，速度直接起飞\r\n\r\n大家可以试试渲染优化，提示词在一楼",
+          "url": "https://x.com/PMbackttfuture/status/2128831420563071360",
+          "published_at": "2026-12-04T12:38:57Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "AI产品黄叔(@PMbackttfuture)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "我们如何让 AI 工作流成本降低 100 倍、速度提升 27%：不再让 LLM 做决策",
+          "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+          "published_at": "2026-12-04T12:29:39.466000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "dev.to"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "看来终于不用争论 antigravity 哪个 computer use 最好用了，官方亲儿子版本很快就要来了\r\n\r\n看起来是每个应用又独立的 sub agent 驱动，支持多应用并行 很期待啊",
+          "url": "https://x.com/vikingmute/status/2128824850647269701",
+          "published_at": "2026-12-04T12:12:50Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "Viking(@vikingmute)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Otari by Mozilla AI - 你的智能体所需的所有模型和工具",
+          "url": "https://www.producthunt.com/r/SLPSJ2ER5R52BR",
+          "published_at": "2026-12-04T11:25:37.505000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.producthunt.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "AI引发的加密担忧为投资者提供了参与这波热潮的新方式",
+          "url": "https://www.businessinsider.com/ai-encryption-scare-cybersecurity-stocks-investment-opportunity-bitcoin-market-boom-2026-12",
+          "published_at": "2026-12-04T10:53:49.717000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.businessinsider.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Tell HN: 不要让 AI 在浏览器中使用 AWS",
+          "url": "https://news.ycombinator.com/item?id=50759127",
+          "published_at": "2026-12-04T10:53:48.407000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "news.ycombinator.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "全球最大 AI 研究会议揭示了该领域的未来",
+          "url": "https://www.nature.com/articles/d41586-026-02726-8",
+          "published_at": "2026-12-04T10:21:34.576000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.nature.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "今日股市：OpenAI 报告重燃对 AI 的担忧，道琼斯指数、标普 500 指数和纳斯达克指数下跌，就业报告即将发布",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "published_at": "2026-12-04T10:05:37.889000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "finance.yahoo.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "经合组织警告：AI主导的攻击对经济构成“重大”威胁",
+          "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
+          "published_at": "2026-12-04T10:05:37.864000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.ft.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "SoduWork - 适用于每个岗位的 AI",
+          "url": "https://www.producthunt.com/r/ZY3GAZ4OGNA62R",
+          "published_at": "2026-12-04T10:05:37.853000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.producthunt.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "6e8a0dd912d8806f",
-      "etag": "\"6b115155-6f2fb\"",
-      "last_modified": "Thu, 03 Dec 2026 11:24:05 GMT"
+      "etag": "\"6b1305dc-7b181\"",
+      "last_modified": "Fri, 04 Dec 2026 18:26:36 GMT"
     },
     "GitHub Releases · LangChain": {
       "items": [
+        {
+          "title": "langchain-core==1.9.0",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+          "published_at": "2026-12-04T20:27:17Z",
+          "site_name": "GitHub Releases",
+          "source": [
+            "GitHub Releases · LangChain"
+          ],
+          "category": "release",
+          "priority": "P1",
+          "tags": [
+            "agent",
+            "python"
+          ],
+          "metadata": {
+            "repository": "langchain-ai/langchain",
+            "release": "langchain-core==1.9.0"
+          },
+          "also_seen_in": []
+        },
         {
           "title": "langchain-anthropic==1.8.0",
           "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
@@ -4534,26 +4571,6 @@
           "metadata": {
             "repository": "langchain-ai/langchain",
             "release": "langchain-openai==1.8.6"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "langchain-core==1.9.0",
-          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
-          "published_at": "2026-12-03T16:25:41Z",
-          "site_name": "GitHub Releases",
-          "source": [
-            "GitHub Releases · LangChain"
-          ],
-          "category": "release",
-          "priority": "P1",
-          "tags": [
-            "agent",
-            "python"
-          ],
-          "metadata": {
-            "repository": "langchain-ai/langchain",
-            "release": "langchain-core==1.9.0"
           },
           "also_seen_in": []
         },
@@ -4698,10 +4715,10 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "bbfaca93c3615337",
-      "etag": "W/\"0ae1b16d245a1c010a494d75dbeb050f\""
+      "etag": "W/\"1d121eda8da5abc1ff087d9bf5d27d07\""
     },
     "GitHub Releases · OpenAI Python": {
       "items": [
@@ -4917,16 +4934,16 @@
         }
       ],
       "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "99e358fe532ee3b9",
       "etag": "W/\"719805a311deee3b12f6d32e49f3e722\""
     },
     "Hacker News": {
       "items": [
         {
-          "title": "Agent harnesses need their eBPF",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
-          "published_at": "2026-12-03T03:55:54Z",
+          "title": "C64 3D first person game written in assembly by an LLM",
+          "url": "https://github.com/needlestack/lest-c64",
+          "published_at": "2026-12-04T19:33:25Z",
           "site_name": "Hacker News",
           "source": [
             "Hacker News"
@@ -4937,23 +4954,287 @@
             "community"
           ],
           "metadata": {
-            "hn_id": 50740535,
-            "score": 257,
-            "comments": 73
+            "hn_id": 50765708,
+            "score": 30,
+            "comments": 2
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "published_at": "2026-12-04T13:52:04Z",
+          "site_name": "Hacker News",
+          "source": [
+            "Hacker News"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [
+            "community"
+          ],
+          "metadata": {
+            "hn_id": 50760716,
+            "score": 225,
+            "comments": 129
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+          "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
+          "published_at": "2026-12-04T12:37:52Z",
+          "site_name": "Hacker News",
+          "source": [
+            "Hacker News"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [
+            "community"
+          ],
+          "metadata": {
+            "hn_id": 50759957,
+            "score": 552,
+            "comments": 212
           },
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "dab31b3ea2d6e110"
     },
     "Lobsters": {
       "items": [
         {
-          "title": "2027 Gem Fellowship: Applications are Open",
-          "url": "https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open",
-          "published_at": "2026-12-03T17:22:52Z",
+          "title": "Post-Quantum GitHub SSH",
+          "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
+          "published_at": "2026-12-04T20:34:00Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Towards Proof of Authorship",
+          "url": "https://evancz.dev/towards-proof-of-authorship",
+          "published_at": "2026-12-04T20:27:31Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "The future of Lume",
+          "url": "https://lume.land/blog/posts/lume-4",
+          "published_at": "2026-12-04T18:05:06Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser",
+          "url": "https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser",
+          "published_at": "2026-12-04T17:56:41Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "An OS with no threads - The Actor Model",
+          "url": "https://www.timdbg.com/posts/dbgos-actor-model",
+          "published_at": "2026-12-04T12:13:36Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Odin Just Broke Its ABI (On Purpose)",
+          "url": "https://youtu.be/OC0j7A2hn3A",
+          "published_at": "2026-12-04T09:24:24Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "What are you doing this weekend?",
+          "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+          "published_at": "2026-12-04T09:15:28Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+          "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+          "published_at": "2026-12-04T04:33:51Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "from paper to screen: HarfBuzz and the shaping of digital text",
+          "url": "https://behdad.org/doc/from-paper-to-screen.pdf",
+          "published_at": "2026-12-04T03:32:54Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Wax: A User-Friendly Syntax for WebAssembly",
+          "url": "https://tarides.com/blog/2026-11-26-wax",
+          "published_at": "2026-12-03T22:42:18Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "How I almost found the eMudhra d=4 Private Key",
+          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+          "published_at": "2026-12-03T22:33:57Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
+          "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts",
+          "published_at": "2026-12-03T20:56:06Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "An interactive reading of the leaked Windows XP source code",
+          "url": "https://lr0.org/blog/p/winxp",
+          "published_at": "2026-12-03T19:04:00Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+          "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
+          "published_at": "2026-12-03T18:47:42Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "published_at": "2026-12-03T18:37:43Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "WebGPU - Futhark on your GPU in your browser",
+          "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+          "published_at": "2026-12-03T17:57:20Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "A Correctness Approach for Modern Systems Software",
+          "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+          "published_at": "2026-12-03T17:31:16Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -4968,20 +5249,6 @@
           "title": "Why x86 is unfathomably bloated",
           "url": "https://oxetene.net/why-x86-is-unfathomably-bloated",
           "published_at": "2026-12-03T17:15:25Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Behind the tools that made Thief and System Shock",
-          "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
-          "published_at": "2026-12-03T16:12:53Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5021,20 +5288,6 @@
           "also_seen_in": []
         },
         {
-          "title": "An email, calendar, and contacts all-in-one engine is exciting, actually",
-          "url": "https://ergaster.org/thoughts/pimalaya-first-stable-release",
-          "published_at": "2026-12-03T14:40:39Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
           "title": "1.1.1.1 is a palindrome",
           "url": "https://cachebag.sh/journal/palindrome",
           "published_at": "2026-12-03T13:56:27Z",
@@ -5052,20 +5305,6 @@
           "title": "I realized that Mitos looks like an appealing successor to Helix",
           "url": "https://ergaster.org/thoughts/mitos-helix-successor",
           "published_at": "2026-12-03T13:05:37Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "XFce3: Now 100% Free Software! Linux Gazette #43 (July 1999)",
-          "url": "https://linuxgazette.net/issue43/jacobowitz.xfce.html",
-          "published_at": "2026-12-03T11:30:42Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5105,118 +5344,6 @@
           "also_seen_in": []
         },
         {
-          "title": "Proof-Oriented Programming in Verus vs. Lean",
-          "url": "https://willcrichton.net/notes/verus-lean-bitset",
-          "published_at": "2026-12-03T05:08:23Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
-          "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop",
-          "published_at": "2026-12-03T03:49:09Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "HTML esoterica - en-GB vs en_GB",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/1",
-          "published_at": "2026-12-03T02:49:30Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "A Collision for 38-Step SHA-256",
-          "url": "https://eprint.iacr.org/2026/2913",
-          "published_at": "2026-12-03T01:33:01Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "NixOS specialisations",
-          "url": "https://nobe4.fr/posts/nixos-specialisations",
-          "published_at": "2026-12-02T22:38:34Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "published_at": "2026-12-02T22:25:01Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "NPM crossed 1T monthly downloads in September",
-          "url": "https://jonchurch.com/npm-global-trend",
-          "published_at": "2026-12-02T18:56:24Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-          "url": "https://8e9f.github.io/amber_eye",
-          "published_at": "2026-12-02T18:31:50Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
           "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
           "published_at": "2026-12-02T16:29:47Z",
@@ -5229,90 +5356,62 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "counting large numbers of events in small floating point registers",
-          "url": "https://dotat.at/@/2026-12-02-approx-count.html",
-          "published_at": "2026-12-02T16:21:15Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Implementing 128-bit atomics in Cranelift",
-          "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift",
-          "published_at": "2026-12-02T15:30:00Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Continuwuity v26.11.0",
-          "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
-          "published_at": "2026-12-02T13:26:41Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Take care redacting WebP images",
-          "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
-          "published_at": "2026-12-02T07:16:08Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "The Big List of Slop",
-          "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop",
-          "published_at": "2026-12-01T15:42:22Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "543366e477095d2d",
-      "etag": "\"dnbanlgrmsvk-cao\"",
-      "last_modified": "Thu, 03 Dec 2026 18:03:33 GMT"
+      "etag": "\"dnc8mvdy7kc0-cd4\"",
+      "last_modified": "Fri, 04 Dec 2026 20:41:14 GMT"
     },
     "OpenAI News": {
       "items": [
         {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "2026-12-04T16:00:00Z",
+          "site_name": "OpenAI",
+          "source": [
+            "OpenAI News"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
           "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
           "url": "https://openai.com/business/customer-stories/intuit",
           "published_at": "2026-12-03T14:00:00Z",
+          "site_name": "OpenAI",
+          "source": [
+            "OpenAI News"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "published_at": "2026-12-03T12:00:00Z",
+          "site_name": "OpenAI",
+          "source": [
+            "OpenAI News"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "published_at": "2026-12-03T08:00:00Z",
           "site_name": "OpenAI",
           "source": [
             "OpenAI News"
@@ -5394,8 +5493,8 @@
           "also_seen_in": []
         },
         {
-          "title": "Bringing dots to more people in ChatGPT",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "title": "Momentic builds software tests that adapt as products change",
+          "url": "https://openai.com/business/customer-stories/momentic",
           "published_at": "2026-12-02T00:00:00Z",
           "site_name": "OpenAI",
           "source": [
@@ -5408,8 +5507,8 @@
           "also_seen_in": []
         },
         {
-          "title": "Momentic builds software tests that adapt as products change",
-          "url": "https://openai.com/business/customer-stories/momentic",
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
           "published_at": "2026-12-02T00:00:00Z",
           "site_name": "OpenAI",
           "source": [
@@ -5506,8 +5605,8 @@
           "also_seen_in": []
         },
         {
-          "title": "How Intentful uses dots to make more time for growth",
-          "url": "https://openai.com/business/customer-stories/intentful-dots",
+          "title": "How iFood scales coding agents across 15,000 repositories",
+          "url": "https://openai.com/business/customer-stories/ifood",
           "published_at": "2026-11-24T00:00:00Z",
           "site_name": "OpenAI",
           "source": [
@@ -5534,8 +5633,8 @@
           "also_seen_in": []
         },
         {
-          "title": "How iFood scales coding agents across 15,000 repositories",
-          "url": "https://openai.com/business/customer-stories/ifood",
+          "title": "How Intentful uses dots to make more time for growth",
+          "url": "https://openai.com/business/customer-stories/intentful-dots",
           "published_at": "2026-11-24T00:00:00Z",
           "site_name": "OpenAI",
           "source": [
@@ -5674,20 +5773,6 @@
           "also_seen_in": []
         },
         {
-          "title": "Deploying Daybreak Red",
-          "url": "https://openai.com/business/learn/deploying-daybreak-red",
-          "published_at": "2026-11-19T00:00:00Z",
-          "site_name": "OpenAI",
-          "source": [
-            "OpenAI News"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
           "title": "Explore the Codex Security Plugin",
           "url": "https://openai.com/business/learn/codex-security-plugin-demo",
           "published_at": "2026-11-19T00:00:00Z",
@@ -5704,6 +5789,20 @@
         {
           "title": "See PR scans in action",
           "url": "https://openai.com/business/learn/pr-scans-demo",
+          "published_at": "2026-11-19T00:00:00Z",
+          "site_name": "OpenAI",
+          "source": [
+            "OpenAI News"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Deploying Daybreak Red",
+          "url": "https://openai.com/business/learn/deploying-daybreak-red",
           "published_at": "2026-11-19T00:00:00Z",
           "site_name": "OpenAI",
           "source": [
@@ -5966,56 +6065,28 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "More ways to move care forward with ChatGPT for Healthcare",
-          "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-          "published_at": "2026-11-16T06:00:00Z",
-          "site_name": "OpenAI",
-          "source": [
-            "OpenAI News"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Advancing computer-use agents for healthcare teams",
-          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-          "published_at": "2026-11-16T06:00:00Z",
-          "site_name": "OpenAI",
-          "source": [
-            "OpenAI News"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "The King’s Trust and OpenAI launch £1m partnership",
-          "url": "https://openai.com/index/the-kings-trust-and-openai",
-          "published_at": "2026-11-16T00:00:00Z",
-          "site_name": "OpenAI",
-          "source": [
-            "OpenAI News"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "d48a00c0f16df136"
     },
     "Google Developers Blog": {
       "items": [
+        {
+          "title": "Catch token misuse with Agent Anomaly Detection",
+          "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection",
+          "published_at": null,
+          "site_name": "Google Developers",
+          "source": [
+            "Google Developers Blog"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
         {
           "title": "Bringing Google Antigravity to Your Eclipse IDE!",
           "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide",
@@ -6101,20 +6172,6 @@
           "also_seen_in": []
         },
         {
-          "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
-          "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds",
-          "published_at": null,
-          "site_name": "Google Developers",
-          "source": [
-            "Google Developers Blog"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
           "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
           "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise",
           "published_at": null,
@@ -6145,6 +6202,20 @@
         {
           "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
           "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui",
+          "published_at": null,
+          "site_name": "Google Developers",
+          "source": [
+            "Google Developers Blog"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+          "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds",
           "published_at": null,
           "site_name": "Google Developers",
           "source": [
@@ -6281,28 +6352,28 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
+        }
+      ],
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
+      "config_hash": "f3d360c8e952cc69"
+    },
+    "AWS Machine Learning Blog": {
+      "items": [
         {
-          "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
-          "url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver",
-          "published_at": null,
-          "site_name": "Google Developers",
+          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+          "published_at": "2026-12-04T15:47:36Z",
+          "site_name": "AWS Machine Learning",
           "source": [
-            "Google Developers Blog"
+            "AWS Machine Learning Blog"
           ],
           "category": "ai",
           "priority": "P1",
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        }
-      ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
-      "config_hash": "f3d360c8e952cc69"
-    },
-    "AWS Machine Learning Blog": {
-      "items": [
+        },
         {
           "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
           "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
@@ -6568,29 +6639,43 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
+        }
+      ],
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
+      "config_hash": "c02e7df21eebe513",
+      "last_modified": "Fri, 04 Dec 2026 19:59:00 GMT"
+    },
+    "NVIDIA Developer Blog": {
+      "items": [
         {
-          "title": "Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach",
-          "url": "https://aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach",
-          "published_at": "2026-11-19T18:48:55Z",
-          "site_name": "AWS Machine Learning",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+          "published_at": "2026-12-04T17:49:23Z",
+          "site_name": "NVIDIA Developer",
           "source": [
-            "AWS Machine Learning Blog"
+            "NVIDIA Developer Blog"
           ],
           "category": "ai",
           "priority": "P1",
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        }
-      ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
-      "config_hash": "c02e7df21eebe513",
-      "last_modified": "Thu, 03 Dec 2026 18:02:06 GMT"
-    },
-    "NVIDIA Developer Blog": {
-      "items": [
+        },
+        {
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+          "published_at": "2026-12-04T16:00:00Z",
+          "site_name": "NVIDIA Developer",
+          "source": [
+            "NVIDIA Developer Blog"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
         {
           "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
           "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
@@ -6982,41 +7067,13 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
-          "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0",
-          "published_at": "2026-11-16T16:00:00Z",
-          "site_name": "NVIDIA Developer",
-          "source": [
-            "NVIDIA Developer Blog"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1",
-          "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1",
-          "published_at": "2026-11-16T16:00:00Z",
-          "site_name": "NVIDIA Developer",
-          "source": [
-            "NVIDIA Developer Blog"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "99054d1ca9d8add0",
-      "etag": "\"be1eaf245f1d5a788549a38edd7c1b42\"",
-      "last_modified": "Thu, 03 Dec 2026 18:00:00 GMT"
+      "etag": "\"fe8de4cece204b89f2b3d8afeceee20c\"",
+      "last_modified": "Fri, 04 Dec 2026 19:22:27 GMT"
     },
     "Cloudflare AI": {
       "items": [
@@ -7301,8 +7358,8 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "977709218bb0c815",
       "last_modified": "Tue, 27 Oct 2026 19:27:28 GMT"
     },
@@ -7449,14 +7506,42 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "3c54010710f1f90f",
       "etag": "\"cc79f92abb5e4b54e17655847d3e0b25\"",
       "last_modified": "Mon, 30 Nov 2026 20:55:27 GMT"
     },
     "Stack Overflow Blog": {
       "items": [
+        {
+          "title": "Escaping the \"large language molasses\" of the agentic web",
+          "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web",
+          "published_at": "2026-12-04T08:40:00Z",
+          "site_name": "Stack Overflow Blog",
+          "source": [
+            "Stack Overflow Blog"
+          ],
+          "category": "engineering",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Making an AI agent cite a source for every claim",
+          "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim",
+          "published_at": "2026-12-03T23:07:14Z",
+          "site_name": "Stack Overflow Blog",
+          "source": [
+            "Stack Overflow Blog"
+          ],
+          "category": "engineering",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
         {
           "title": "Closing the knowledge loop",
           "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop",
@@ -7988,40 +8073,12 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "Why Your Sandbox Never Quite Matches Production (And Why That's Fine)",
-          "url": "https://stackoverflow.blog/2026/10/13/why-your-sandbox-never-quite-matches-production-and-why-that-s-fine",
-          "published_at": "2026-10-13T16:35:35Z",
-          "site_name": "Stack Overflow Blog",
-          "source": [
-            "Stack Overflow Blog"
-          ],
-          "category": "engineering",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Keep calm and call clone with Rust",
-          "url": "https://stackoverflow.blog/2026/10/13/keep-calm-and-call-clone-with-rust",
-          "published_at": "2026-10-13T07:40:00Z",
-          "site_name": "Stack Overflow Blog",
-          "source": [
-            "Stack Overflow Blog"
-          ],
-          "category": "engineering",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "116c6c56b6b65f7e",
-      "etag": "\"faf1586a05625a1f5a958f0134f7dcd9-ssl\""
+      "etag": "\"fd275198ddd69c3861d2743a3ade494f-ssl\""
     },
     "OSV.dev": {
       "items": [
@@ -8776,12 +8833,116 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "b568b17dd33f8972"
     },
     "CISA KEV": {
       "items": [
+        {
+          "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+          "published_at": "2026-12-04T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2026-139934",
+            "aliases": [
+              "CVE-2026-139934"
+            ],
+            "vendor": "Microsoft",
+            "product": "Azure API Management (APIM)",
+            "due_date": "2026-12-07",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
+          "published_at": "2026-12-04T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2026-80325",
+            "aliases": [
+              "CVE-2026-80325"
+            ],
+            "vendor": "Ping Identity",
+            "product": "PingIDM",
+            "due_date": "2026-12-07",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+          "published_at": "2026-12-04T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2026-80326",
+            "aliases": [
+              "CVE-2026-80326"
+            ],
+            "vendor": "Ping Identity",
+            "product": "PingIDM",
+            "due_date": "2026-12-07",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
+          "published_at": "2026-12-03T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2026-87887",
+            "aliases": [
+              "CVE-2026-87887"
+            ],
+            "vendor": "Acronis",
+            "product": "Acronis Backup",
+            "due_date": "2026-12-17",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
         {
           "title": "TYPO3 CMS Information Disclosure Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
@@ -9303,110 +9464,6 @@
           "also_seen_in": []
         },
         {
-          "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129448",
-          "published_at": "2026-11-20T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-129448",
-            "aliases": [
-              "CVE-2026-129448"
-            ],
-            "vendor": "Apache",
-            "product": "Roller",
-            "due_date": "2026-11-23",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123890",
-          "published_at": "2026-11-20T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-123890",
-            "aliases": [
-              "CVE-2026-123890"
-            ],
-            "vendor": "Broadcom",
-            "product": "VMware vCenter",
-            "due_date": "2026-11-23",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-42884",
-          "published_at": "2026-11-20T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2025-42884",
-            "aliases": [
-              "CVE-2025-42884"
-            ],
-            "vendor": "SAP",
-            "product": "NetWeaver",
-            "due_date": "2026-11-23",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76466",
-          "published_at": "2026-11-20T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-76466",
-            "aliases": [
-              "CVE-2026-76466"
-            ],
-            "vendor": "Cisco",
-            "product": "Expressway Series",
-            "due_date": "2026-11-23",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
           "title": "JFrog Artifactory Improper Limitation of a Pathname to a Restricted Directory Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-66384",
           "published_at": "2026-08-27T00:00:00Z",
@@ -9693,11 +9750,11 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-03T18:04:00.246741+00:00",
-      "checked_at": "2026-12-03T18:04:00.246741+00:00",
+      "fetched_at": "2026-12-04T20:41:26.170405+00:00",
+      "checked_at": "2026-12-04T20:41:26.170405+00:00",
       "config_hash": "62cebf61d5a8b1d0",
-      "etag": "\"1d1c39-66183a3f000a8\"",
-      "last_modified": "Mon, 30 Nov 2026 19:44:39 GMT"
+      "etag": "\"1d3986-661d3554f6fd8\"",
+      "last_modified": "Fri, 04 Dec 2026 18:49:17 GMT"
     }
   },
   "schema_version": 2
