@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T01:39:27.587034+00:00",
+  "generated_at": "2026-12-06T13:10:11.758882+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -1352,12 +1352,12 @@
       "id": "SR-0035",
       "subject": "obra/superpowers",
       "html_url": "https://github.com/obra/superpowers",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600350+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.572896+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.748215+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -1636,9 +1636,11 @@
       "subject": "ayghri/i-have-adhd",
       "html_url": "https://github.com/ayghri/i-have-adhd",
       "source": "search:topic:developer-tools stars:>500 archived:false",
-      "also_seen_in": [],
+      "also_seen_in": [
+        "trending:weekly/python"
+      ],
       "enqueued_at": "2026-10-29T05:25:53.601353+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.574534+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.749602+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -2728,7 +2730,7 @@
       "id": "SR-0076",
       "subject": "mvanhorn/last30days-skill",
       "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "trending:daily/python",
         "trending:weekly/python",
@@ -2736,7 +2738,7 @@
         "trending:daily/all"
       ],
       "enqueued_at": "2026-10-29T12:10:02.308918+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.574176+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.749341+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -2831,15 +2833,15 @@
       "id": "SR-0079",
       "subject": "every-app/open-seo",
       "html_url": "https://github.com/every-app/open-seo",
-      "source": "trending:weekly/typescript",
+      "source": "trending:daily/typescript",
       "also_seen_in": [],
       "enqueued_at": "2026-10-29T12:10:02.311013+00:00",
-      "metadata_synced_at": "2026-11-17T02:54:18.141635+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.750646+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 27975,
-      "pushed_at": "2026-11-13T09:01:14Z",
+      "stars": 29843,
+      "pushed_at": "2026-12-05T00:09:33Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -6859,15 +6861,15 @@
       "id": "SR-0201",
       "subject": "google-gemini/gemini-skills",
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "source": "trending:daily/python",
+      "source": "trending:weekly/python",
       "also_seen_in": [],
       "enqueued_at": "2026-11-06T15:53:10.810122+00:00",
-      "metadata_synced_at": "2026-11-06T15:53:10.810122+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.753729+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 4414,
-      "pushed_at": "2026-11-05T17:44:48Z",
+      "stars": 5108,
+      "pushed_at": "2026-12-03T06:42:04Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -7579,13 +7581,13 @@
       "id": "SR-0223",
       "subject": "cathrynlavery/diagram-design",
       "html_url": "https://github.com/cathrynlavery/diagram-design",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false",
         "trending:daily/all"
       ],
       "enqueued_at": "2026-11-08T20:23:14.913368+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.574273+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.749376+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -8264,14 +8266,14 @@
       "id": "SR-0244",
       "subject": "google-labs-code/stitch-skills",
       "html_url": "https://github.com/google-labs-code/stitch-skills",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "trending:daily/typescript",
         "trending:weekly/typescript",
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-11T16:00:51.646125+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.577102+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.751397+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
@@ -8993,14 +8995,14 @@
       "id": "SR-0266",
       "subject": "elementalsouls/Claude-BugHunter",
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "trending:weekly/python",
         "trending:daily/python",
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-15T15:34:46.706513+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.575816+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.750341+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -13164,6 +13166,137 @@
       "history": [
         {
           "at": "2026-12-06T01:39:27.586198+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0394",
+      "subject": "krillinai/OpenCreator",
+      "html_url": "https://github.com/krillinai/OpenCreator",
+      "source": "trending:daily/typescript",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-06T13:10:11.751620+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.751620+00:00",
+      "state": "candidate",
+      "license": "Apache-2.0",
+      "archived": false,
+      "stars": 14867,
+      "pushed_at": "2026-12-02T07:06:36Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=Apache-2.0",
+          "checked_at": "2026-12-06T13:10:11.751620+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-06T13:10:11.751620+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0395",
+      "subject": "RinDig/icm-architect",
+      "html_url": "https://github.com/RinDig/icm-architect",
+      "source": "trending:daily/all",
+      "also_seen_in": [
+        "trending:daily/python",
+        "trending:weekly/python"
+      ],
+      "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.752846+00:00",
+      "state": "candidate",
+      "license": "MIT",
+      "archived": false,
+      "stars": 6676,
+      "pushed_at": "2026-10-24T02:19:43Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=MIT",
+          "checked_at": "2026-12-06T13:10:11.752846+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-06T13:10:11.752846+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0396",
+      "subject": "nickrunning/wechat-selkies",
+      "html_url": "https://github.com/nickrunning/wechat-selkies",
+      "source": "trending:daily/python",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-06T13:10:11.753842+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.753842+00:00",
+      "state": "candidate",
+      "license": "MIT",
+      "archived": false,
+      "stars": 4939,
+      "pushed_at": "2026-12-01T02:17:14Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=MIT",
+          "checked_at": "2026-12-06T13:10:11.753842+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-06T13:10:11.753842+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0397",
+      "subject": "alexgreensh/anidoodle",
+      "html_url": "https://github.com/alexgreensh/anidoodle",
+      "source": "trending:weekly/typescript",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-06T13:10:11.754791+00:00",
+      "metadata_synced_at": "2026-12-06T13:10:11.754791+00:00",
+      "state": "candidate",
+      "license": "Apache-2.0",
+      "archived": false,
+      "stars": 2816,
+      "pushed_at": "2026-11-05T20:35:49Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=Apache-2.0",
+          "checked_at": "2026-12-06T13:10:11.754791+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-06T13:10:11.754791+00:00",
           "event": "enqueued",
           "by": "worklens-bot",
           "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
