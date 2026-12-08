@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:43:45.763125+00:00",
+  "generated_at": "2026-12-08T23:27:45.775923+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -621,18 +621,18 @@
       "id": "SR-0013",
       "subject": "sickn33/agentic-awesome-skills",
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "search:topic:developer-tools stars:>500 archived:false",
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-10-24T05:53:20.218088+00:00",
-      "metadata_synced_at": "2026-11-20T16:56:47.848328+00:00",
+      "metadata_synced_at": "2026-12-08T23:27:45.769258+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 50042,
-      "pushed_at": "2026-11-20T16:51:28Z",
+      "stars": 51147,
+      "pushed_at": "2026-12-08T22:41:34Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1635,12 +1635,12 @@
       "id": "SR-0043",
       "subject": "ayghri/i-have-adhd",
       "html_url": "https://github.com/ayghri/i-have-adhd",
-      "source": "trending:weekly/python",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-10-29T05:25:53.601353+00:00",
-      "metadata_synced_at": "2026-12-08T10:43:45.754905+00:00",
+      "metadata_synced_at": "2026-12-08T23:27:45.769087+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -2935,15 +2935,15 @@
       "id": "SR-0082",
       "subject": "expo/skills",
       "html_url": "https://github.com/expo/skills",
-      "source": "trending:daily/all",
+      "source": "trending:daily/python",
       "also_seen_in": [],
       "enqueued_at": "2026-10-29T12:10:02.315149+00:00",
-      "metadata_synced_at": "2026-10-31T12:08:54.865419+00:00",
+      "metadata_synced_at": "2026-12-08T23:27:45.772661+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 3972,
-      "pushed_at": "2026-10-30T20:29:57Z",
+      "stars": 4357,
+      "pushed_at": "2026-12-08T16:59:07Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -8267,14 +8267,14 @@
       "id": "SR-0244",
       "subject": "google-labs-code/stitch-skills",
       "html_url": "https://github.com/google-labs-code/stitch-skills",
-      "source": "trending:weekly/all",
+      "source": "trending:weekly/typescript",
       "also_seen_in": [
         "trending:daily/typescript",
         "trending:weekly/typescript",
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-11T16:00:51.646125+00:00",
-      "metadata_synced_at": "2026-12-08T10:43:45.756549+00:00",
+      "metadata_synced_at": "2026-12-08T23:27:45.770521+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
@@ -8999,14 +8999,14 @@
       "id": "SR-0266",
       "subject": "elementalsouls/Claude-BugHunter",
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "source": "trending:weekly/all",
+      "source": "trending:weekly/python",
       "also_seen_in": [
         "trending:weekly/python",
         "trending:daily/python",
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-15T15:34:46.706513+00:00",
-      "metadata_synced_at": "2026-12-08T10:43:45.755601+00:00",
+      "metadata_synced_at": "2026-12-08T23:27:45.769661+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -13221,11 +13221,11 @@
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
-      "metadata_synced_at": "2026-12-07T21:40:36.823416+00:00",
+      "metadata_synced_at": "2026-12-08T23:27:45.771168+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 8613,
+      "stars": 9992,
       "pushed_at": "2026-10-24T02:19:43Z",
       "checks": {
         "license_declared": {
