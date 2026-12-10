@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T10:57:07.124391+00:00",
+  "generated_at": "2026-12-10T02:48:37.590915+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -759,19 +759,19 @@
       "id": "SR-0017",
       "subject": "tt-a1i/archify",
       "html_url": "https://github.com/tt-a1i/archify",
-      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "search:topic:developer-tools stars:>500 archived:false",
         "search:topic:claude-code stars:>50 archived:false",
         "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
       ],
       "enqueued_at": "2026-10-25T06:07:53.832478+00:00",
-      "metadata_synced_at": "2026-11-25T14:09:42.322157+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.577378+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 99803,
-      "pushed_at": "2026-11-25T14:05:54Z",
+      "stars": 106961,
+      "pushed_at": "2026-12-10T01:53:08Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1637,12 +1637,12 @@
       "id": "SR-0043",
       "subject": "ayghri/i-have-adhd",
       "html_url": "https://github.com/ayghri/i-have-adhd",
-      "source": "trending:daily/python",
+      "source": "trending:weekly/python",
       "also_seen_in": [
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-10-29T05:25:53.601353+00:00",
-      "metadata_synced_at": "2026-12-09T10:57:07.111835+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.578355+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -3536,12 +3536,12 @@
       "source": "trending:daily/python",
       "also_seen_in": [],
       "enqueued_at": "2026-10-30T12:04:33.694113+00:00",
-      "metadata_synced_at": "2026-11-14T11:21:49.198940+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.578920+00:00",
       "state": "candidate",
       "license": "AGPL-3.0",
       "archived": false,
-      "stars": 42225,
-      "pushed_at": "2026-11-14T10:49:56Z",
+      "stars": 43442,
+      "pushed_at": "2026-12-10T02:46:42Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4052,17 +4052,17 @@
       "id": "SR-0116",
       "subject": "Imbad0202/academic-research-skills",
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
-      "source": "search:topic:prompt-engineering stars:>300 archived:false",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:daily/python"
       ],
       "enqueued_at": "2026-10-31T05:11:50.010575+00:00",
-      "metadata_synced_at": "2026-12-08T10:43:45.755023+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.578529+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 60031,
-      "pushed_at": "2026-12-08T09:59:16Z",
+      "stars": 60257,
+      "pushed_at": "2026-12-10T01:49:35Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -4658,17 +4658,17 @@
       "id": "SR-0134",
       "subject": "mksglu/context-mode",
       "html_url": "https://github.com/mksglu/context-mode",
-      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
+      "source": "trending:daily/all",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-11-01T05:43:49.691666+00:00",
-      "metadata_synced_at": "2026-11-13T16:06:43.008803+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.579435+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 34030,
-      "pushed_at": "2026-11-13T15:57:23Z",
+      "stars": 35439,
+      "pushed_at": "2026-12-09T03:32:46Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -12238,15 +12238,15 @@
       "id": "SR-0365",
       "subject": "udaysharmadev/Gravitas",
       "html_url": "https://github.com/udaysharmadev/Gravitas",
-      "source": "search:topic:prompt-engineering stars:>300 archived:false",
+      "source": "trending:weekly/python",
       "also_seen_in": [],
       "enqueued_at": "2026-11-30T21:12:28.169994+00:00",
-      "metadata_synced_at": "2026-12-04T20:41:41.789259+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.587802+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 1116,
-      "pushed_at": "2026-12-04T17:39:17Z",
+      "stars": 1212,
+      "pushed_at": "2026-12-09T14:17:00Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -13188,15 +13188,15 @@
       "id": "SR-0394",
       "subject": "krillinai/OpenCreator",
       "html_url": "https://github.com/krillinai/OpenCreator",
-      "source": "trending:daily/typescript",
+      "source": "trending:weekly/typescript",
       "also_seen_in": [],
       "enqueued_at": "2026-12-06T13:10:11.751620+00:00",
-      "metadata_synced_at": "2026-12-07T21:40:36.822327+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.581489+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 14951,
-      "pushed_at": "2026-12-07T11:13:32Z",
+      "stars": 14994,
+      "pushed_at": "2026-12-08T00:57:53Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -13220,17 +13220,17 @@
       "id": "SR-0395",
       "subject": "RinDig/icm-architect",
       "html_url": "https://github.com/RinDig/icm-architect",
-      "source": "trending:daily/all",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:daily/python",
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
-      "metadata_synced_at": "2026-12-08T23:27:45.771168+00:00",
+      "metadata_synced_at": "2026-12-10T02:48:37.582294+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 9992,
+      "stars": 10611,
       "pushed_at": "2026-10-24T02:19:43Z",
       "checks": {
         "license_declared": {
