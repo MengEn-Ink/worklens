@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T19:31:17.706252+00:00",
+  "generated_at": "2026-12-11T10:05:17.794926+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -766,12 +766,12 @@
         "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
       ],
       "enqueued_at": "2026-10-25T06:07:53.832478+00:00",
-      "metadata_synced_at": "2026-12-10T02:48:37.577378+00:00",
+      "metadata_synced_at": "2026-12-11T10:05:17.788442+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 106961,
-      "pushed_at": "2026-12-10T01:53:08Z",
+      "stars": 107687,
+      "pushed_at": "2026-12-11T05:18:24Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4058,12 +4058,12 @@
         "trending:daily/python"
       ],
       "enqueued_at": "2026-10-31T05:11:50.010575+00:00",
-      "metadata_synced_at": "2026-12-10T02:48:37.578529+00:00",
+      "metadata_synced_at": "2026-12-11T10:05:17.788964+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 60257,
-      "pushed_at": "2026-12-10T01:49:35Z",
+      "stars": 60419,
+      "pushed_at": "2026-12-11T09:57:33Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -4664,12 +4664,12 @@
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-11-01T05:43:49.691666+00:00",
-      "metadata_synced_at": "2026-12-10T02:48:37.579435+00:00",
+      "metadata_synced_at": "2026-12-11T10:05:17.789372+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 35439,
-      "pushed_at": "2026-12-09T03:32:46Z",
+      "stars": 36064,
+      "pushed_at": "2026-12-11T03:32:43Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -13231,11 +13231,11 @@
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
-      "metadata_synced_at": "2026-12-10T19:31:17.700180+00:00",
+      "metadata_synced_at": "2026-12-11T10:05:17.790601+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 10611,
+      "stars": 11123,
       "pushed_at": "2026-10-24T02:19:43Z",
       "checks": {
         "license_declared": {
