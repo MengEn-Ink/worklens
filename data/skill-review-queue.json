@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T05:44:24.563486+00:00",
+  "generated_at": "2026-12-12T23:56:24.222819+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -4664,15 +4664,16 @@
       "html_url": "https://github.com/mksglu/context-mode",
       "source": "trending:daily/all",
       "also_seen_in": [
-        "search:topic:claude-code stars:>50 archived:false"
+        "search:topic:claude-code stars:>50 archived:false",
+        "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-01T05:43:49.691666+00:00",
-      "metadata_synced_at": "2026-12-11T10:05:17.789372+00:00",
+      "metadata_synced_at": "2026-12-12T23:56:24.211155+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 36064,
-      "pushed_at": "2026-12-11T03:32:43Z",
+      "stars": 37887,
+      "pushed_at": "2026-12-12T21:53:39Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -6801,18 +6802,18 @@
       "id": "SR-0199",
       "subject": "google/skills",
       "html_url": "https://github.com/google/skills",
-      "source": "trending:weekly/python",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:daily/python",
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-11-06T15:53:10.806226+00:00",
-      "metadata_synced_at": "2026-11-16T18:19:43.064469+00:00",
+      "metadata_synced_at": "2026-12-12T23:56:24.212157+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 24363,
-      "pushed_at": "2026-11-16T18:07:48Z",
+      "stars": 26004,
+      "pushed_at": "2026-12-11T21:51:25Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -12672,10 +12673,11 @@
       "source": "search:topic:agent-skills stars:>50 archived:false",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false",
-        "trending:daily/typescript"
+        "trending:daily/typescript",
+        "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-12-03T18:04:11.711673+00:00",
-      "metadata_synced_at": "2026-12-12T05:44:24.552438+00:00",
+      "metadata_synced_at": "2026-12-12T23:56:24.209067+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -13235,11 +13237,11 @@
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
-      "metadata_synced_at": "2026-12-11T10:05:17.790601+00:00",
+      "metadata_synced_at": "2026-12-12T23:56:24.213505+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 11123,
+      "stars": 11666,
       "pushed_at": "2026-10-24T02:19:43Z",
       "checks": {
         "license_declared": {
@@ -13982,12 +13984,12 @@
       "id": "SR-0418",
       "subject": "KKKKhazix/khazix-skills",
       "html_url": "https://github.com/KKKKhazix/khazix-skills",
-      "source": "trending:daily/all",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:daily/python"
       ],
       "enqueued_at": "2026-12-12T05:44:24.555262+00:00",
-      "metadata_synced_at": "2026-12-12T05:44:24.555262+00:00",
+      "metadata_synced_at": "2026-12-12T23:56:24.212443+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -14166,6 +14168,40 @@
       "history": [
         {
           "at": "2026-12-12T05:44:24.562786+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0424",
+      "subject": "anthropics/defending-code-reference-harness",
+      "html_url": "https://github.com/anthropics/defending-code-reference-harness",
+      "source": "trending:weekly/python",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-12T23:56:24.214254+00:00",
+      "metadata_synced_at": "2026-12-12T23:56:24.214254+00:00",
+      "state": "candidate",
+      "license": "NOASSERTION",
+      "archived": false,
+      "stars": 8055,
+      "pushed_at": "2026-08-06T21:42:09Z",
+      "checks": {
+        "license_declared": {
+          "status": "fail",
+          "evidence": "GitHub API：license.spdx_id=NOASSERTION",
+          "checked_at": "2026-12-12T23:56:24.214254+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [
+        "license_unrecognized"
+      ],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-12T23:56:24.214254+00:00",
           "event": "enqueued",
           "by": "worklens-bot",
           "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
