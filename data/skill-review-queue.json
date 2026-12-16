@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T04:55:48.618605+00:00",
+  "generated_at": "2026-12-16T03:38:58.627275+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -767,12 +767,12 @@
         "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
       ],
       "enqueued_at": "2026-10-25T06:07:53.832478+00:00",
-      "metadata_synced_at": "2026-12-14T06:18:13.849985+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.617138+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 109803,
-      "pushed_at": "2026-12-14T05:25:36Z",
+      "stars": 111049,
+      "pushed_at": "2026-12-16T01:25:17Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1357,17 +1357,17 @@
       "id": "SR-0035",
       "subject": "obra/superpowers",
       "html_url": "https://github.com/obra/superpowers",
-      "source": "trending:weekly/all",
+      "source": "trending:daily/all",
       "also_seen_in": [
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600350+00:00",
-      "metadata_synced_at": "2026-12-08T10:43:45.753754+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.616506+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 334716,
-      "pushed_at": "2026-12-08T04:44:40Z",
+      "stars": 338614,
+      "pushed_at": "2026-12-15T23:21:03Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1460,18 +1460,18 @@
       "id": "SR-0038",
       "subject": "DietrichGebert/ponytail",
       "html_url": "https://github.com/DietrichGebert/ponytail",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "search:topic:prompt-engineering stars:>300 archived:false",
         "trending:daily/all"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600486+00:00",
-      "metadata_synced_at": "2026-12-13T13:10:14.519445+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.616601+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 211290,
-      "pushed_at": "2026-12-13T04:58:39Z",
+      "stars": 214036,
+      "pushed_at": "2026-12-14T17:44:57Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -7896,18 +7896,18 @@
       "id": "SR-0232",
       "subject": "anthropics/claude-plugins-official",
       "html_url": "https://github.com/anthropics/claude-plugins-official",
-      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:daily/python",
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-11-10T02:41:17.897695+00:00",
-      "metadata_synced_at": "2026-12-07T07:41:17.120655+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.618024+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 49339,
-      "pushed_at": "2026-12-07T07:33:26Z",
+      "stars": 49959,
+      "pushed_at": "2026-12-15T19:58:49Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -9315,16 +9315,16 @@
       "id": "SR-0275",
       "subject": "Shubhamsaboo/awesome-llm-apps",
       "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "source": "trending:daily/python",
+      "source": "trending:weekly/python",
       "also_seen_in": [
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-11-15T20:59:46.668912+00:00",
-      "metadata_synced_at": "2026-12-14T06:18:13.849636+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.616810+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 148023,
+      "stars": 148195,
       "pushed_at": "2026-12-11T20:29:35Z",
       "checks": {
         "license_declared": {
@@ -11802,13 +11802,13 @@
       "id": "SR-0351",
       "subject": "AlexsJones/llmfit",
       "html_url": "https://github.com/AlexsJones/llmfit",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/rust",
       "also_seen_in": [
         "trending:daily/all",
         "trending:weekly/rust"
       ],
       "enqueued_at": "2026-11-28T07:38:17.850820+00:00",
-      "metadata_synced_at": "2026-12-15T04:55:48.612269+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.618519+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -13251,11 +13251,11 @@
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
-      "metadata_synced_at": "2026-12-14T06:18:13.853106+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.620268+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 12083,
+      "stars": 12793,
       "pushed_at": "2026-10-24T02:19:43Z",
       "checks": {
         "license_declared": {
@@ -14356,16 +14356,16 @@
       "id": "SR-0429",
       "subject": "openai/skills",
       "html_url": "https://github.com/openai/skills",
-      "source": "trending:daily/all",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:daily/python"
       ],
       "enqueued_at": "2026-12-14T06:18:13.851914+00:00",
-      "metadata_synced_at": "2026-12-15T04:55:48.612697+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.619012+00:00",
       "state": "candidate",
       "license": null,
       "archived": false,
-      "stars": 29607,
+      "stars": 30266,
       "pushed_at": "2026-10-28T17:31:41Z",
       "checks": {
         "license_declared": {
@@ -14456,10 +14456,10 @@
       "id": "SR-0432",
       "subject": "arjun988/blender-skills",
       "html_url": "https://github.com/arjun988/blender-skills",
-      "source": "trending:daily/typescript",
+      "source": "trending:weekly/typescript",
       "also_seen_in": [],
       "enqueued_at": "2026-12-15T04:55:48.614267+00:00",
-      "metadata_synced_at": "2026-12-15T04:55:48.614267+00:00",
+      "metadata_synced_at": "2026-12-16T03:38:58.621249+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
