@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:29:17.422187+00:00",
+  "generated_at": "2026-12-18T14:51:56.183415+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -1362,12 +1362,12 @@
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600350+00:00",
-      "metadata_synced_at": "2026-12-16T03:38:58.616506+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.172633+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 338614,
-      "pushed_at": "2026-12-15T23:21:03Z",
+      "stars": 340197,
+      "pushed_at": "2026-12-18T01:26:20Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1466,11 +1466,11 @@
         "trending:daily/all"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600486+00:00",
-      "metadata_synced_at": "2026-12-17T05:30:43.340378+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.172736+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 214873,
+      "stars": 215825,
       "pushed_at": "2026-12-14T17:44:57Z",
       "checks": {
         "license_declared": {
@@ -4030,9 +4030,11 @@
       "subject": "shanraisshan/claude-code-best-practice",
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
       "source": "trending:daily/all",
-      "also_seen_in": [],
+      "also_seen_in": [
+        "trending:weekly/all"
+      ],
       "enqueued_at": "2026-10-31T05:11:50.010290+00:00",
-      "metadata_synced_at": "2026-12-17T20:29:17.412741+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.174088+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -6880,15 +6882,18 @@
       "id": "SR-0201",
       "subject": "google-gemini/gemini-skills",
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "source": "trending:weekly/python",
-      "also_seen_in": [],
+      "source": "trending:daily/all",
+      "also_seen_in": [
+        "trending:daily/python",
+        "trending:weekly/python"
+      ],
       "enqueued_at": "2026-11-06T15:53:10.810122+00:00",
-      "metadata_synced_at": "2026-12-14T06:18:13.855189+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.178159+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 5319,
-      "pushed_at": "2026-12-10T18:03:36Z",
+      "stars": 6397,
+      "pushed_at": "2026-12-18T08:44:00Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -11581,17 +11586,18 @@
       "id": "SR-0344",
       "subject": "Leonxlnx/cinetic",
       "html_url": "https://github.com/Leonxlnx/cinetic",
-      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "source": "trending:daily/typescript",
       "also_seen_in": [
-        "search:topic:claude-code stars:>50 archived:false"
+        "search:topic:claude-code stars:>50 archived:false",
+        "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-11-27T00:32:10.168025+00:00",
-      "metadata_synced_at": "2026-11-27T00:32:10.168025+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.179419+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 1403,
-      "pushed_at": "2026-11-27T00:17:12Z",
+      "stars": 3488,
+      "pushed_at": "2026-12-16T16:54:37Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -13254,17 +13260,17 @@
       "id": "SR-0395",
       "subject": "RinDig/icm-architect",
       "html_url": "https://github.com/RinDig/icm-architect",
-      "source": "trending:weekly/all",
+      "source": "trending:weekly/python",
       "also_seen_in": [
         "trending:daily/python",
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-12-06T13:10:11.752846+00:00",
-      "metadata_synced_at": "2026-12-17T05:30:43.343296+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.176457+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 13075,
+      "stars": 13380,
       "pushed_at": "2026-10-24T02:19:43Z",
       "checks": {
         "license_declared": {
@@ -14371,11 +14377,11 @@
         "trending:daily/python"
       ],
       "enqueued_at": "2026-12-14T06:18:13.851914+00:00",
-      "metadata_synced_at": "2026-12-17T05:30:43.342355+00:00",
+      "metadata_synced_at": "2026-12-18T14:51:56.175177+00:00",
       "state": "candidate",
       "license": null,
       "archived": false,
-      "stars": 30390,
+      "stars": 30459,
       "pushed_at": "2026-10-28T17:31:41Z",
       "checks": {
         "license_declared": {
