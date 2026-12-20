@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:54:17.676214+00:00",
+  "generated_at": "2026-12-20T04:37:54.460902+00:00",
   "candidates": [
     {
       "full_name": "morluto/rea",
@@ -35,13 +35,14 @@
       "archived": false,
       "pushed_at": "2026-12-18T20:25:20Z",
       "updated_at": "2026-12-18T20:23:14Z",
-      "source": "trending:daily/typescript",
+      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
       "collected_at": "2026-12-18T20:26:21.276598+00:00",
       "also_seen_in": [
-        "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
         "search:topic:claude-code stars:>50 archived:false",
-        "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}"
+        "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}",
+        "trending:daily/typescript"
       ],
+      "relationships": [],
       "first_seen_at": "2026-12-18T14:51:14.499046+00:00"
     },
     {
@@ -846,6 +847,41 @@
       "first_seen_at": "2026-10-28T06:51:48.450195+00:00"
     },
     {
+      "full_name": "koala73/worldmonitor",
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "language": "TypeScript",
+      "stars": 95773,
+      "forks": 14653,
+      "open_issues": 378,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-20T04:25:14Z",
+      "updated_at": "2026-12-20T04:34:38Z",
+      "source": "trending:weekly/all",
+      "collected_at": "2026-12-20T04:37:55.272163+00:00",
+      "also_seen_in": [
+        "trending:weekly/typescript"
+      ],
+      "relationships": [],
+      "first_seen_at": "2026-12-08T23:26:19.787102+00:00"
+    },
+    {
       "full_name": "louislam/uptime-kuma",
       "html_url": "https://github.com/louislam/uptime-kuma",
       "description": "A fancy self-hosted monitoring tool",
@@ -877,41 +913,6 @@
         "MengEn-Ink:starred"
       ],
       "first_seen_at": "2026-10-28T06:51:48.450143+00:00"
-    },
-    {
-      "full_name": "koala73/worldmonitor",
-      "html_url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "topics": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
-      ],
-      "language": "TypeScript",
-      "stars": 95572,
-      "forks": 14633,
-      "open_issues": 384,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-18T20:26:25Z",
-      "updated_at": "2026-12-18T20:23:25Z",
-      "source": "trending:weekly/all",
-      "collected_at": "2026-12-18T20:26:45.288897+00:00",
-      "also_seen_in": [
-        "trending:weekly/typescript"
-      ],
-      "relationships": [],
-      "first_seen_at": "2026-12-08T23:26:19.787102+00:00"
     },
     {
       "full_name": "cheaper-inference/OmniRoute",
@@ -1434,11 +1435,8 @@
       "archived": false,
       "pushed_at": "2026-12-18T20:15:31Z",
       "updated_at": "2026-12-18T20:18:03Z",
-      "source": "trending:daily/python",
+      "source": "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}",
       "collected_at": "2026-12-18T20:26:45.288870+00:00",
-      "also_seen_in": [
-        "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
-      ],
       "first_seen_at": "2026-12-18T14:51:14.499046+00:00"
     },
     {
@@ -2424,15 +2422,15 @@
         "trading"
       ],
       "language": "Python",
-      "stars": 40246,
-      "forks": 6534,
-      "open_issues": 35,
+      "stars": 40801,
+      "forks": 6578,
+      "open_issues": 27,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-18T20:06:21Z",
-      "updated_at": "2026-12-18T19:35:03Z",
+      "pushed_at": "2026-12-19T05:01:04Z",
+      "updated_at": "2026-12-20T04:37:14Z",
       "source": "trending:daily/python",
-      "collected_at": "2026-12-18T20:26:35.170766+00:00",
+      "collected_at": "2026-12-20T04:37:55.907101+00:00",
       "first_seen_at": "2026-12-18T20:26:14.212785+00:00"
     },
     {
@@ -5307,15 +5305,15 @@
         "workflow-automation"
       ],
       "language": "Go",
-      "stars": 10595,
-      "forks": 759,
-      "open_issues": 462,
+      "stars": 10601,
+      "forks": 760,
+      "open_issues": 471,
       "license": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-18T20:22:03Z",
-      "updated_at": "2026-12-18T18:05:44Z",
+      "pushed_at": "2026-12-20T02:28:44Z",
+      "updated_at": "2026-12-20T01:15:54Z",
       "source": "trending:weekly/go",
-      "collected_at": "2026-12-18T20:27:02.322021+00:00",
+      "collected_at": "2026-12-20T04:37:57.582349+00:00",
       "first_seen_at": "2026-12-16T15:15:32.027824+00:00"
     },
     {
@@ -5949,6 +5947,35 @@
       "first_seen_at": "2026-12-15T04:51:57.923435+00:00"
     },
     {
+      "full_name": "bookorbit/bookorbit",
+      "html_url": "https://github.com/bookorbit/bookorbit",
+      "description": "BookOrbit: Your Reading Space",
+      "topics": [
+        "audiobook-player",
+        "digital-library",
+        "docker",
+        "ebook-reader",
+        "library-management",
+        "metadata-management",
+        "nestjs",
+        "oidc-single-sign-on",
+        "opds",
+        "self-hosted",
+        "vue"
+      ],
+      "language": "TypeScript",
+      "stars": 8536,
+      "forks": 643,
+      "open_issues": 765,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-20T01:09:54Z",
+      "updated_at": "2026-12-20T04:26:36Z",
+      "source": "trending:weekly/typescript",
+      "collected_at": "2026-12-20T04:37:56.872037+00:00",
+      "first_seen_at": "2026-12-14T06:17:12.220915+00:00"
+    },
+    {
       "full_name": "HKUDS/Game-Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
@@ -5975,35 +6002,6 @@
       "source": "search:created:>{days_ago:30} stars:>300",
       "collected_at": "2026-12-19T22:54:41.645305+00:00",
       "first_seen_at": "2026-12-09T10:54:02.097279+00:00"
-    },
-    {
-      "full_name": "bookorbit/bookorbit",
-      "html_url": "https://github.com/bookorbit/bookorbit",
-      "description": "BookOrbit: Your Reading Space",
-      "topics": [
-        "audiobook-player",
-        "digital-library",
-        "docker",
-        "ebook-reader",
-        "library-management",
-        "metadata-management",
-        "nestjs",
-        "oidc-single-sign-on",
-        "opds",
-        "self-hosted",
-        "vue"
-      ],
-      "language": "TypeScript",
-      "stars": 8379,
-      "forks": 631,
-      "open_issues": 758,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-18T20:22:13Z",
-      "updated_at": "2026-12-18T20:15:15Z",
-      "source": "trending:weekly/typescript",
-      "collected_at": "2026-12-18T20:27:16.221061+00:00",
-      "first_seen_at": "2026-12-14T06:17:12.220915+00:00"
     },
     {
       "full_name": "Osmantic/ODS",
@@ -9753,32 +9751,6 @@
       "source": "search:topic:prompt-engineering stars:>300 archived:false",
       "collected_at": "2026-12-19T22:55:01.556782+00:00",
       "first_seen_at": "2026-12-17T20:26:13.955824+00:00"
-    },
-    {
-      "full_name": "Zaneris/passenger",
-      "html_url": "https://github.com/Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "topics": [
-        "avalonia",
-        "csharp",
-        "debugger",
-        "dotnet",
-        "ide",
-        "mcp",
-        "profiler",
-        "roslyn"
-      ],
-      "language": "C#",
-      "stars": 2297,
-      "forks": 160,
-      "open_issues": 178,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-18T20:19:00Z",
-      "updated_at": "2026-12-18T19:28:04Z",
-      "source": "trending:daily/all",
-      "collected_at": "2026-12-18T20:26:45.288863+00:00",
-      "first_seen_at": "2026-12-16T15:15:32.027824+00:00"
     },
     {
       "full_name": "reshaped-ui/reshaped",
@@ -15230,177 +15202,207 @@
   "source_status": {
     "repository:wuyoscar/AISafetyHot-Hub": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "repository:DIYgod/RSSHub": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "repository:mshibanami/GitHubTrendingRSS": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "repository:CodeSigils/skill-discovery": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "repository:VoltAgent/awesome-agent-skills": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "profile:MengEn-Ink:owned": {
       "ok": true,
       "count": 30,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "profile:MengEn-Ink:starred": {
       "ok": true,
       "count": 65,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:agent-skills stars:>50 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:github-pages stars:>100 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:design-system stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:developer-tools stars:>500 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:ai-agent stars:>500 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:created:>{days_ago:30} stars:>300": {
       "ok": true,
       "count": 30,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:created:>{days_ago:90} topic:ai-agent stars:>100": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:claude-code stars:>50 archived:false": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:rag stars:>300 archived:false pushed:>{days_ago:30}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:prompt-engineering stars:>300 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:workflow-automation stars:>300 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:shadcn-ui stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:react-components stars:>500 archived:false pushed:>{days_ago:60}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:rss stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-19T22:54:17.676214+00:00"
     },
     "trending:daily/all": {
       "ok": true,
-      "count": 14,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "count": 13,
+      "listed": 13,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:weekly/all": {
       "ok": true,
       "count": 16,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "listed": 16,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:daily/python": {
       "ok": true,
-      "count": 14,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "count": 12,
+      "listed": 12,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:daily/typescript": {
       "ok": true,
-      "count": 16,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "count": 15,
+      "listed": 15,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:weekly/python": {
       "ok": true,
       "count": 19,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "listed": 19,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:weekly/typescript": {
       "ok": true,
       "count": 18,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "listed": 18,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:weekly/go": {
       "ok": true,
       "count": 22,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "listed": 22,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "trending:weekly/rust": {
       "ok": true,
       "count": 12,
-      "cached": true,
-      "fetched_at": "2026-12-19T19:40:57.266955+00:00"
+      "listed": 12,
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00"
     },
     "mention:ai-news": {
       "ok": true,
       "count": 2,
       "listed": 7,
-      "fetched_at": "2026-12-19T22:54:17.676214+00:00",
+      "fetched_at": "2026-12-20T04:37:54.460902+00:00",
       "skipped": 5
     }
   },
