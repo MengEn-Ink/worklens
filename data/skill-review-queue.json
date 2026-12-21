@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T05:04:37.524296+00:00",
+  "generated_at": "2026-12-21T17:47:30.530458+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -631,12 +631,12 @@
         "trending:daily/python"
       ],
       "enqueued_at": "2026-10-24T05:53:20.218088+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.580857+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.518578+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 52498,
-      "pushed_at": "2026-12-20T09:56:16Z",
+      "stars": 53382,
+      "pushed_at": "2026-12-21T17:37:31Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1976,17 +1976,18 @@
       "id": "SR-0053",
       "subject": "SnailSploit/Claude-Red",
       "html_url": "https://github.com/SnailSploit/Claude-Red",
-      "source": "trending:daily/python",
+      "source": "trending:daily/all",
       "also_seen_in": [
-        "trending:weekly/python"
+        "trending:weekly/python",
+        "trending:daily/python"
       ],
       "enqueued_at": "2026-10-29T05:25:53.603573+00:00",
-      "metadata_synced_at": "2026-11-16T18:19:43.065941+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.521672+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 11111,
-      "pushed_at": "2026-11-11T13:48:05Z",
+      "stars": 13213,
+      "pushed_at": "2026-11-17T14:13:12Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4042,12 +4043,12 @@
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-31T05:11:50.010290+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.580649+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.518224+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 74264,
-      "pushed_at": "2026-12-20T06:32:49Z",
+      "stars": 74733,
+      "pushed_at": "2026-12-21T06:33:45Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4684,12 +4685,12 @@
         "trending:daily/all"
       ],
       "enqueued_at": "2026-11-01T05:43:49.691666+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.581148+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.519086+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 43073,
-      "pushed_at": "2026-12-20T13:10:56Z",
+      "stars": 43620,
+      "pushed_at": "2026-12-21T13:26:18Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -6890,14 +6891,14 @@
       "id": "SR-0201",
       "subject": "google-gemini/gemini-skills",
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "trending:daily/python",
         "trending:weekly/python",
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-06T15:53:10.810122+00:00",
-      "metadata_synced_at": "2026-12-20T19:54:07.868722+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.522906+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
@@ -10454,12 +10455,12 @@
       "source": "trending:weekly/python",
       "also_seen_in": [],
       "enqueued_at": "2026-11-20T16:56:47.848459+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.581108+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.519024+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 43974,
-      "pushed_at": "2026-12-14T17:34:46Z",
+      "stars": 44004,
+      "pushed_at": "2026-12-21T01:06:54Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -11838,12 +11839,12 @@
         "trending:weekly/rust"
       ],
       "enqueued_at": "2026-11-28T07:38:17.850820+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.581166+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.519121+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 41704,
-      "pushed_at": "2026-12-20T11:38:36Z",
+      "stars": 41780,
+      "pushed_at": "2026-12-21T11:40:32Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -14494,11 +14495,11 @@
       "source": "trending:weekly/typescript",
       "also_seen_in": [],
       "enqueued_at": "2026-12-15T04:55:48.614267+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.583078+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.522463+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 8763,
+      "stars": 8922,
       "pushed_at": "2026-12-10T16:47:06Z",
       "checks": {
         "license_declared": {
@@ -15477,12 +15478,12 @@
       "source": "trending:weekly/python",
       "also_seen_in": [],
       "enqueued_at": "2026-12-19T13:59:42.631442+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.583789+00:00",
+      "metadata_synced_at": "2026-12-21T17:47:30.523683+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 6024,
-      "pushed_at": "2026-12-20T08:22:01Z",
+      "stars": 6040,
+      "pushed_at": "2026-12-21T03:37:47Z",
       "checks": {
         "license_declared": {
           "status": "pass",
