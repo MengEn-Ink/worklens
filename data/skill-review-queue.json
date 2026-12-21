@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T23:21:00.279820+00:00",
+  "generated_at": "2026-12-21T05:04:37.524296+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -10937,7 +10937,7 @@
       "id": "SR-0324",
       "subject": "heygen-com/hyperframes",
       "html_url": "https://github.com/heygen-com/hyperframes",
-      "source": "trending:daily/typescript",
+      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false",
         "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
@@ -10946,7 +10946,7 @@
         "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-11-23T00:46:01.063399+00:00",
-      "metadata_synced_at": "2026-12-20T23:21:00.265990+00:00",
+      "metadata_synced_at": "2026-12-21T05:04:37.511996+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,

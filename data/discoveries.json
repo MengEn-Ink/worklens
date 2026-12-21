@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:17:48.908749+00:00",
+  "generated_at": "2026-12-21T05:04:13.319875+00:00",
   "candidates": [
     {
       "full_name": "morluto/rea",
@@ -759,10 +759,9 @@
       "archived": false,
       "pushed_at": "2026-12-19T22:52:57Z",
       "updated_at": "2026-12-19T22:49:56Z",
-      "source": "trending:daily/typescript",
+      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
       "collected_at": "2026-12-19T22:54:24.345139+00:00",
       "also_seen_in": [
-        "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
         "search:topic:claude-code stars:>50 archived:false",
         "trending:weekly/typescript"
       ],
@@ -866,15 +865,15 @@
         "situation"
       ],
       "language": "TypeScript",
-      "stars": 95773,
-      "forks": 14653,
-      "open_issues": 378,
+      "stars": 95885,
+      "forks": 14673,
+      "open_issues": 381,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-20T04:25:14Z",
-      "updated_at": "2026-12-20T04:34:38Z",
+      "pushed_at": "2026-12-21T05:03:11Z",
+      "updated_at": "2026-12-21T04:43:33Z",
       "source": "trending:weekly/all",
-      "collected_at": "2026-12-20T04:37:55.272163+00:00",
+      "collected_at": "2026-12-21T05:04:14.518283+00:00",
       "also_seen_in": [
         "trending:weekly/typescript"
       ],
@@ -1010,11 +1009,8 @@
       "archived": false,
       "pushed_at": "2026-12-19T22:49:56Z",
       "updated_at": "2026-12-19T22:18:55Z",
-      "source": "trending:weekly/python",
+      "source": "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}",
       "collected_at": "2026-12-19T22:54:54.752276+00:00",
-      "also_seen_in": [
-        "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}"
-      ],
       "first_seen_at": "2026-12-02T13:45:17.191863+00:00"
     },
     {
@@ -1445,7 +1441,6 @@
       "also_seen_in": [
         "trending:daily/python"
       ],
-      "relationships": [],
       "first_seen_at": "2026-12-19T13:59:08.467569+00:00"
     },
     {
@@ -2469,6 +2464,38 @@
       "first_seen_at": "2026-12-16T15:15:32.027824+00:00"
     },
     {
+      "full_name": "HKUDS/Vibe-Trading",
+      "html_url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "language": "Python",
+      "stars": 41106,
+      "forks": 6629,
+      "open_issues": 58,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-20T15:57:57Z",
+      "updated_at": "2026-12-21T05:04:13Z",
+      "source": "trending:daily/all",
+      "collected_at": "2026-12-21T05:04:13.850545+00:00",
+      "also_seen_in": [
+        "trending:daily/python"
+      ],
+      "relationships": [],
+      "first_seen_at": "2026-12-18T20:26:14.212785+00:00"
+    },
+    {
       "full_name": "chakra-ui/chakra-ui",
       "html_url": "https://github.com/chakra-ui/chakra-ui",
       "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
@@ -2501,38 +2528,6 @@
       "source": "search:topic:react-components stars:>500 archived:false pushed:>{days_ago:60}",
       "collected_at": "2026-12-20T23:18:44.533275+00:00",
       "first_seen_at": "2026-11-29T13:09:33.396995+00:00"
-    },
-    {
-      "full_name": "HKUDS/Vibe-Trading",
-      "html_url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "topics": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
-      ],
-      "language": "Python",
-      "stars": 40801,
-      "forks": 6578,
-      "open_issues": 27,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-19T05:01:04Z",
-      "updated_at": "2026-12-20T04:37:14Z",
-      "source": "trending:daily/all",
-      "collected_at": "2026-12-20T04:37:55.907101+00:00",
-      "also_seen_in": [
-        "trending:daily/python"
-      ],
-      "relationships": [],
-      "first_seen_at": "2026-12-18T20:26:14.212785+00:00"
     },
     {
       "full_name": "ahujasid/mcp-for-blender",
@@ -3631,7 +3626,6 @@
       "also_seen_in": [
         "trending:daily/typescript"
       ],
-      "relationships": [],
       "first_seen_at": "2026-12-19T13:59:08.467569+00:00"
     },
     {
@@ -5676,15 +5670,15 @@
         "workflow-automation"
       ],
       "language": "Go",
-      "stars": 10601,
-      "forks": 760,
-      "open_issues": 471,
+      "stars": 10615,
+      "forks": 761,
+      "open_issues": 480,
       "license": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-20T02:28:44Z",
-      "updated_at": "2026-12-20T01:15:54Z",
+      "pushed_at": "2026-12-21T01:47:44Z",
+      "updated_at": "2026-12-21T03:24:30Z",
       "source": "trending:weekly/go",
-      "collected_at": "2026-12-20T04:37:57.582349+00:00",
+      "collected_at": "2026-12-21T05:04:16.881943+00:00",
       "first_seen_at": "2026-12-16T15:15:32.027824+00:00"
     },
     {
@@ -6130,15 +6124,15 @@
         "vue"
       ],
       "language": "TypeScript",
-      "stars": 8536,
-      "forks": 643,
-      "open_issues": 765,
+      "stars": 8680,
+      "forks": 661,
+      "open_issues": 776,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-20T01:09:54Z",
-      "updated_at": "2026-12-20T04:26:36Z",
+      "pushed_at": "2026-12-20T12:50:28Z",
+      "updated_at": "2026-12-21T04:57:01Z",
       "source": "trending:weekly/typescript",
-      "collected_at": "2026-12-20T04:37:56.872037+00:00",
+      "collected_at": "2026-12-21T05:04:15.664156+00:00",
       "first_seen_at": "2026-12-14T06:17:12.220915+00:00"
     },
     {
@@ -7433,6 +7427,42 @@
       "first_seen_at": "2026-11-30T21:07:26.856464+00:00"
     },
     {
+      "full_name": "abhinavxd/libredesk",
+      "html_url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "language": "Go",
+      "stars": 5629,
+      "forks": 521,
+      "open_issues": 130,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-20T10:04:24Z",
+      "updated_at": "2026-12-21T04:51:19Z",
+      "source": "trending:weekly/go",
+      "collected_at": "2026-12-21T05:04:16.396742+00:00",
+      "first_seen_at": "2026-12-14T06:17:12.220915+00:00"
+    },
+    {
       "full_name": "fallow-rs/fallow",
       "html_url": "https://github.com/fallow-rs/fallow",
       "description": "Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.",
@@ -7537,42 +7567,6 @@
       "source": "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}",
       "collected_at": "2026-12-20T23:18:54.913254+00:00",
       "first_seen_at": "2026-12-18T20:26:14.212785+00:00"
-    },
-    {
-      "full_name": "abhinavxd/libredesk",
-      "html_url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "topics": [
-        "ai-agent",
-        "chat-widget",
-        "customer-service",
-        "customer-success",
-        "customer-support",
-        "customer-support-automation",
-        "golang",
-        "helpcenter",
-        "helpdesk",
-        "intercom",
-        "knowledge-base",
-        "livechat",
-        "omnichannel",
-        "self-hosted",
-        "support",
-        "ticketing-system",
-        "vue",
-        "zendesk"
-      ],
-      "language": "Go",
-      "stars": 5479,
-      "forks": 508,
-      "open_issues": 127,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-19T21:39:17Z",
-      "updated_at": "2026-12-19T22:45:59Z",
-      "source": "trending:weekly/go",
-      "collected_at": "2026-12-19T22:54:38.078297+00:00",
-      "first_seen_at": "2026-12-14T06:17:12.220915+00:00"
     },
     {
       "full_name": "kirodotdev/KiroCrew",
@@ -15034,177 +15028,207 @@
   "source_status": {
     "repository:wuyoscar/AISafetyHot-Hub": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "repository:DIYgod/RSSHub": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "repository:mshibanami/GitHubTrendingRSS": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "repository:CodeSigils/skill-discovery": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "repository:VoltAgent/awesome-agent-skills": {
       "ok": true,
+      "count": 1,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "profile:MengEn-Ink:owned": {
       "ok": true,
       "count": 30,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "profile:MengEn-Ink:starred": {
       "ok": true,
       "count": 65,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:agent-skills stars:>50 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:github-pages stars:>100 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:design-system stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:developer-tools stars:>500 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:ai-agent stars:>500 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:created:>{days_ago:30} stars:>300": {
       "ok": true,
       "count": 30,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:created:>{days_ago:90} topic:ai-agent stars:>100": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:claude-code stars:>50 archived:false": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:rag stars:>300 archived:false pushed:>{days_ago:30}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:prompt-engineering stars:>300 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:workflow-automation stars:>300 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:shadcn-ui stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:react-components stars:>500 archived:false pushed:>{days_ago:60}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:rss stars:>200 archived:false": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}": {
       "ok": true,
-      "count": 20,
+      "count": 21,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}": {
       "ok": true,
       "count": 20,
+      "cached": true,
       "fetched_at": "2026-12-20T23:17:48.908749+00:00"
     },
     "trending:daily/all": {
       "ok": true,
       "count": 14,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "listed": 14,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:weekly/all": {
       "ok": true,
       "count": 16,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "listed": 16,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:daily/python": {
       "ok": true,
-      "count": 16,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "count": 15,
+      "listed": 15,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:daily/typescript": {
       "ok": true,
-      "count": 18,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "count": 13,
+      "listed": 13,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:weekly/python": {
       "ok": true,
-      "count": 18,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "count": 17,
+      "listed": 17,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:weekly/typescript": {
       "ok": true,
       "count": 20,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "listed": 20,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:weekly/go": {
       "ok": true,
       "count": 20,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "listed": 20,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "trending:weekly/rust": {
       "ok": true,
       "count": 14,
-      "cached": true,
-      "fetched_at": "2026-12-20T19:53:46.187688+00:00"
+      "listed": 14,
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00"
     },
     "mention:ai-news": {
       "ok": true,
       "count": 2,
       "listed": 7,
-      "fetched_at": "2026-12-20T23:17:48.908749+00:00",
+      "fetched_at": "2026-12-21T05:04:13.319875+00:00",
       "skipped": 5
     }
   },
