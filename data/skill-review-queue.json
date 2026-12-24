@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:08:22.821589+00:00",
+  "generated_at": "2026-12-24T18:38:33.586145+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -77,12 +77,12 @@
         "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-10-24T04:55:16.586479+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.592183+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.578864+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 123851,
-      "pushed_at": "2026-12-23T11:18:32Z",
+      "stars": 124136,
+      "pushed_at": "2026-12-24T18:33:45Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -109,11 +109,11 @@
       "source": "profile:MengEn-Ink:starred",
       "also_seen_in": [],
       "enqueued_at": "2026-10-24T04:55:16.587131+00:00",
-      "metadata_synced_at": "2026-12-22T02:04:26.467994+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579775+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 48857,
+      "stars": 48863,
       "pushed_at": "2026-12-02T12:09:14Z",
       "checks": {
         "license_declared": {
@@ -178,12 +178,12 @@
         "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}"
       ],
       "enqueued_at": "2026-10-24T04:55:16.588029+00:00",
-      "metadata_synced_at": "2026-12-09T10:57:07.115835+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.581491+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 9877,
-      "pushed_at": "2026-12-09T10:51:57Z",
+      "stars": 10106,
+      "pushed_at": "2026-12-24T18:21:29Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -623,22 +623,23 @@
       "id": "SR-0013",
       "subject": "sickn33/agentic-awesome-skills",
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "trending:daily/all",
+      "source": "search:topic:agent-skills stars:>50 archived:false",
       "also_seen_in": [
         "search:topic:developer-tools stars:>500 archived:false",
         "search:topic:claude-code stars:>50 archived:false",
         "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
         "trending:daily/python",
         "trending:weekly/python",
-        "trending:weekly/all"
+        "trending:weekly/all",
+        "trending:daily/all"
       ],
       "enqueued_at": "2026-10-24T05:53:20.218088+00:00",
-      "metadata_synced_at": "2026-12-24T00:08:22.809450+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579634+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 54688,
-      "pushed_at": "2026-12-23T16:57:50Z",
+      "stars": 54879,
+      "pushed_at": "2026-12-24T18:13:15Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -834,14 +835,16 @@
       "subject": "kucherenko/jscpd",
       "html_url": "https://github.com/kucherenko/jscpd",
       "source": "search:topic:developer-tools stars:>500 archived:false",
-      "also_seen_in": [],
+      "also_seen_in": [
+        "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}"
+      ],
       "enqueued_at": "2026-10-25T06:07:53.833211+00:00",
-      "metadata_synced_at": "2026-10-25T06:07:53.833211+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.582146+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 6447,
-      "pushed_at": "2026-10-25T05:59:54Z",
+      "stars": 6744,
+      "pushed_at": "2026-12-24T17:59:27Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -868,11 +871,11 @@
       "source": "profile:MengEn-Ink:starred",
       "also_seen_in": [],
       "enqueued_at": "2026-10-25T06:07:53.833221+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.596631+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.581657+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 8974,
+      "stars": 8998,
       "pushed_at": "2026-12-17T14:48:59Z",
       "checks": {
         "license_declared": {
@@ -1537,7 +1540,7 @@
       "id": "SR-0040",
       "subject": "thedotmack/claude-mem",
       "html_url": "https://github.com/thedotmack/claude-mem",
-      "source": "search:topic:claude-code stars:>50 archived:false",
+      "source": "search:topic:rag stars:>300 archived:false pushed:>{days_ago:30}",
       "also_seen_in": [
         "trending:daily/typescript",
         "trending:weekly/typescript",
@@ -1546,12 +1549,12 @@
         "search:topic:rag stars:>300 archived:false pushed:>{days_ago:30}"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600755+00:00",
-      "metadata_synced_at": "2026-12-22T02:04:26.466851+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.578910+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 123745,
-      "pushed_at": "2026-12-22T01:54:05Z",
+      "stars": 124033,
+      "pushed_at": "2026-12-24T18:35:29Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -2154,12 +2157,12 @@
         "search:topic:cli stars:>2000 archived:false pushed:>{days_ago:14}"
       ],
       "enqueued_at": "2026-10-29T05:25:53.604668+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.597110+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.581973+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 7078,
-      "pushed_at": "2026-12-23T09:32:43Z",
+      "stars": 7100,
+      "pushed_at": "2026-12-24T12:05:15Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -2757,12 +2760,12 @@
         "trending:daily/all"
       ],
       "enqueued_at": "2026-10-29T12:10:02.308918+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.592452+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579045+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 86958,
-      "pushed_at": "2026-12-23T06:28:18Z",
+      "stars": 87322,
+      "pushed_at": "2026-12-24T06:27:57Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -2791,11 +2794,11 @@
         "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-10-29T12:10:02.309952+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.593535+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579825+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 44767,
+      "stars": 44948,
       "pushed_at": "2026-12-23T06:25:26Z",
       "checks": {
         "license_declared": {
@@ -3651,11 +3654,11 @@
       "source": "profile:MengEn-Ink:starred",
       "also_seen_in": [],
       "enqueued_at": "2026-10-30T14:59:27.207709+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.597228+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.582059+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 6935,
+      "stars": 6974,
       "pushed_at": "2026-12-22T21:22:33Z",
       "checks": {
         "license_declared": {
@@ -3712,19 +3715,19 @@
       "id": "SR-0105",
       "subject": "Gentleman-Programming/gentle-shell",
       "html_url": "https://github.com/Gentleman-Programming/gentle-shell",
-      "source": "search:topic:developer-tools stars:>500 archived:false",
+      "source": "search:topic:agent-skills stars:>50 archived:false",
       "also_seen_in": [
         "search:topic:developer-tools stars:>500 archived:false",
         "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}",
         "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}"
       ],
       "enqueued_at": "2026-10-30T14:59:27.210462+00:00",
-      "metadata_synced_at": "2026-12-20T23:21:00.274059+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.583145+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 3515,
-      "pushed_at": "2026-12-20T22:12:00Z",
+      "stars": 3548,
+      "pushed_at": "2026-12-24T18:08:06Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4079,12 +4082,12 @@
         "trending:daily/python"
       ],
       "enqueued_at": "2026-10-31T05:11:50.010575+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.593127+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579508+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 61569,
-      "pushed_at": "2026-12-23T09:57:44Z",
+      "stars": 61716,
+      "pushed_at": "2026-12-24T16:36:09Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -4383,12 +4386,12 @@
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-31T12:08:54.857058+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.591620+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.578591+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 355826,
-      "pushed_at": "2026-12-21T11:32:25Z",
+      "stars": 356817,
+      "pushed_at": "2026-12-23T14:30:54Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4455,12 +4458,12 @@
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-10-31T19:51:57.681144+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.595516+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.580898+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 16125,
-      "pushed_at": "2026-12-23T11:20:12Z",
+      "stars": 16170,
+      "pushed_at": "2026-12-24T18:36:02Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4852,12 +4855,12 @@
       "source": "search:topic:agent-skills stars:>50 archived:false",
       "also_seen_in": [],
       "enqueued_at": "2026-11-01T20:11:20.100203+00:00",
-      "metadata_synced_at": "2026-11-17T23:28:08.627349+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.584169+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 1126,
-      "pushed_at": "2026-11-17T22:51:55Z",
+      "stars": 1213,
+      "pushed_at": "2026-12-24T18:24:22Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -5774,12 +5777,12 @@
         "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
       ],
       "enqueued_at": "2026-11-04T00:33:38.794958+00:00",
-      "metadata_synced_at": "2026-12-16T15:20:10.881978+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579595+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 60145,
-      "pushed_at": "2026-12-16T15:05:29Z",
+      "stars": 60673,
+      "pushed_at": "2026-12-24T18:07:07Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -5975,12 +5978,12 @@
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-11-04T00:33:38.807052+00:00",
-      "metadata_synced_at": "2026-12-15T04:55:48.618209+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585698+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 91,
-      "pushed_at": "2026-12-15T04:30:15Z",
+      "stars": 92,
+      "pushed_at": "2026-12-24T18:25:02Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -6797,12 +6800,12 @@
       "source": "search:topic:agent-skills stars:>50 archived:false",
       "also_seen_in": [],
       "enqueued_at": "2026-11-06T06:11:12.923461+00:00",
-      "metadata_synced_at": "2026-11-06T06:11:12.923461+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585565+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 81,
-      "pushed_at": "2026-11-06T06:09:27Z",
+      "stars": 134,
+      "pushed_at": "2026-12-24T18:14:10Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -6832,12 +6835,12 @@
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-11-06T15:53:10.806226+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.594679+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.580397+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 26949,
-      "pushed_at": "2026-12-23T02:03:06Z",
+      "stars": 27345,
+      "pushed_at": "2026-12-24T13:30:15Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -6900,11 +6903,11 @@
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-11-06T15:53:10.810122+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.596852+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.581776+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 7830,
+      "stars": 8025,
       "pushed_at": "2026-12-18T16:38:38Z",
       "checks": {
         "license_declared": {
@@ -7818,11 +7821,11 @@
       "source": "profile:MengEn-Ink:starred",
       "also_seen_in": [],
       "enqueued_at": "2026-11-09T18:39:47.625435+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.599048+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.583361+00:00",
       "state": "candidate",
       "license": null,
       "archived": false,
-      "stars": 2563,
+      "stars": 2605,
       "pushed_at": "2026-04-11T18:15:59Z",
       "checks": {
         "license_declared": {
@@ -10952,12 +10955,12 @@
         "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-11-23T00:46:01.063399+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.592268+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.578966+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 112523,
-      "pushed_at": "2026-12-23T11:17:35Z",
+      "stars": 113343,
+      "pushed_at": "2026-12-24T18:32:01Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -11177,18 +11180,18 @@
       "id": "SR-0331",
       "subject": "kortix-ai/CompanyOS",
       "html_url": "https://github.com/kortix-ai/CompanyOS",
-      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
+      "source": "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}",
       "also_seen_in": [
         "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}",
         "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
       ],
       "enqueued_at": "2026-11-25T14:09:42.324146+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.595120+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.580666+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
-      "stars": 20951,
-      "pushed_at": "2026-12-23T11:19:54Z",
+      "stars": 20964,
+      "pushed_at": "2026-12-24T18:36:17Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -11613,11 +11616,11 @@
         "trending:daily/typescript"
       ],
       "enqueued_at": "2026-11-27T00:32:10.168025+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.596199+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.581296+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 11047,
+      "stars": 12220,
       "pushed_at": "2026-12-19T21:40:49Z",
       "checks": {
         "license_declared": {
@@ -12268,12 +12271,12 @@
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-11-30T21:12:28.167726+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.597053+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.581851+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 7514,
-      "pushed_at": "2026-12-23T11:20:00Z",
+      "stars": 7623,
+      "pushed_at": "2026-12-24T18:13:47Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -12300,12 +12303,12 @@
       "source": "search:topic:prompt-engineering stars:>300 archived:false",
       "also_seen_in": [],
       "enqueued_at": "2026-11-30T21:12:28.169994+00:00",
-      "metadata_synced_at": "2026-12-18T20:28:46.708798+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.584063+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 1295,
-      "pushed_at": "2026-12-18T18:42:32Z",
+      "stars": 1313,
+      "pushed_at": "2026-12-24T15:39:45Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -12722,19 +12725,19 @@
       "id": "SR-0378",
       "subject": "garrytan/gstack",
       "html_url": "https://github.com/garrytan/gstack",
-      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "source": "trending:weekly/typescript",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false",
         "trending:daily/typescript",
         "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-12-03T18:04:11.711673+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.592037+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.578769+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 145491,
-      "pushed_at": "2026-12-23T11:16:29Z",
+      "stars": 145649,
+      "pushed_at": "2026-12-24T17:24:29Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -14272,11 +14275,11 @@
       "source": "repository:VoltAgent/awesome-agent-skills",
       "also_seen_in": [],
       "enqueued_at": "2026-12-13T13:10:14.520713+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.593894+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579941+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 38503,
+      "stars": 38540,
       "pushed_at": "2026-12-21T15:06:08Z",
       "checks": {
         "license_declared": {
@@ -15323,12 +15326,12 @@
       "source": "search:topic:prompt-engineering stars:>300 archived:false",
       "also_seen_in": [],
       "enqueued_at": "2026-12-18T20:28:46.710190+00:00",
-      "metadata_synced_at": "2026-12-22T02:04:26.475970+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.584990+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 385,
-      "pushed_at": "2026-12-21T23:49:57Z",
+      "stars": 387,
+      "pushed_at": "2026-12-24T17:38:31Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -16010,12 +16013,12 @@
       "source": "search:created:>{days_ago:30} stars:>300",
       "also_seen_in": [],
       "enqueued_at": "2026-12-22T02:04:26.472180+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.597776+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.582226+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 5593,
-      "pushed_at": "2026-12-20T11:53:42Z",
+      "stars": 6125,
+      "pushed_at": "2026-12-24T02:51:44Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -16206,11 +16209,11 @@
       "source": "trending:daily/python",
       "also_seen_in": [],
       "enqueued_at": "2026-12-23T11:24:23.593176+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.593176+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.579541+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 61473,
+      "stars": 61639,
       "pushed_at": "2026-12-21T09:16:34Z",
       "checks": {
         "license_declared": {
@@ -16367,17 +16370,17 @@
       "id": "SR-0489",
       "subject": "Harrypatria/senior-fde",
       "html_url": "https://github.com/Harrypatria/senior-fde",
-      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "source": "search:topic:claude-code stars:>50 archived:false",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false"
       ],
       "enqueued_at": "2026-12-23T11:24:23.602393+00:00",
-      "metadata_synced_at": "2026-12-23T11:24:23.602393+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585509+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 123,
-      "pushed_at": "2026-12-23T11:18:57Z",
+      "stars": 141,
+      "pushed_at": "2026-12-24T18:36:03Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -16391,6 +16394,168 @@
       "history": [
         {
           "at": "2026-12-23T11:24:23.602393+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0490",
+      "subject": "priyankavergadia/fde-cookbook",
+      "html_url": "https://github.com/priyankavergadia/fde-cookbook",
+      "source": "search:topic:rag stars:>300 archived:false pushed:>{days_ago:30}",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-24T18:38:33.585073+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585073+00:00",
+      "state": "candidate",
+      "license": null,
+      "archived": false,
+      "stars": 374,
+      "pushed_at": "2026-12-24T17:36:13Z",
+      "checks": {
+        "license_declared": {
+          "status": "fail",
+          "evidence": "GitHub API：未声明许可证",
+          "checked_at": "2026-12-24T18:38:33.585073+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [
+        "no_license"
+      ],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:38:33.585073+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0491",
+      "subject": "therandomsecurityguy/signet",
+      "html_url": "https://github.com/therandomsecurityguy/signet",
+      "source": "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-24T18:38:33.585288+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585288+00:00",
+      "state": "candidate",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "stars": 231,
+      "pushed_at": "2026-12-24T18:33:04Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=BSD-3-Clause",
+          "checked_at": "2026-12-24T18:38:33.585288+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:38:33.585288+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0492",
+      "subject": "OpenRootdev/toolindex",
+      "html_url": "https://github.com/OpenRootdev/toolindex",
+      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-24T18:38:33.585675+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585675+00:00",
+      "state": "candidate",
+      "license": "MIT",
+      "archived": false,
+      "stars": 99,
+      "pushed_at": "2026-12-24T18:32:13Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=MIT",
+          "checked_at": "2026-12-24T18:38:33.585675+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:38:33.585675+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0493",
+      "subject": "sublang-ai/spex",
+      "html_url": "https://github.com/sublang-ai/spex",
+      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-24T18:38:33.585717+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585717+00:00",
+      "state": "candidate",
+      "license": "Apache-2.0",
+      "archived": false,
+      "stars": 76,
+      "pushed_at": "2026-12-24T18:14:43Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=Apache-2.0",
+          "checked_at": "2026-12-24T18:38:33.585717+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:38:33.585717+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0494",
+      "subject": "ZLHad/OpenVideoHarness",
+      "html_url": "https://github.com/ZLHad/OpenVideoHarness",
+      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-24T18:38:33.585791+00:00",
+      "metadata_synced_at": "2026-12-24T18:38:33.585791+00:00",
+      "state": "candidate",
+      "license": "MIT",
+      "archived": false,
+      "stars": 63,
+      "pushed_at": "2026-12-24T18:15:01Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=MIT",
+          "checked_at": "2026-12-24T18:38:33.585791+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:38:33.585791+00:00",
           "event": "enqueued",
           "by": "worklens-bot",
           "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
