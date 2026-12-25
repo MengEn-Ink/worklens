@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:38:33.586145+00:00",
+  "generated_at": "2026-12-25T11:27:38.890457+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -1819,12 +1819,12 @@
       "source": "trending:daily/typescript",
       "also_seen_in": [],
       "enqueued_at": "2026-10-29T05:25:53.603049+00:00",
-      "metadata_synced_at": "2026-11-19T12:48:13.571962+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.885251+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 21559,
-      "pushed_at": "2026-11-19T03:44:14Z",
+      "stars": 28946,
+      "pushed_at": "2026-12-24T12:43:55Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4048,12 +4048,12 @@
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-31T05:11:50.010290+00:00",
-      "metadata_synced_at": "2026-12-24T00:08:22.808997+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.884153+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 75440,
-      "pushed_at": "2026-12-23T06:32:22Z",
+      "stars": 75797,
+      "pushed_at": "2026-12-25T06:32:25Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4415,19 +4415,19 @@
       "id": "SR-0126",
       "subject": "anthropics/skills",
       "html_url": "https://github.com/anthropics/skills",
-      "source": "trending:weekly/python",
+      "source": "trending:daily/all",
       "also_seen_in": [
         "trending:weekly/all",
         "trending:daily/python",
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-10-31T12:08:54.857206+00:00",
-      "metadata_synced_at": "2026-12-06T01:39:27.573052+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.883494+00:00",
       "state": "candidate",
       "license": null,
       "archived": false,
-      "stars": 204785,
-      "pushed_at": "2026-12-04T17:29:03Z",
+      "stars": 212122,
+      "pushed_at": "2026-12-22T19:50:01Z",
       "checks": {
         "license_declared": {
           "status": "fail",
@@ -9350,12 +9350,12 @@
         "trending:weekly/python"
       ],
       "enqueued_at": "2026-11-15T20:59:46.668912+00:00",
-      "metadata_synced_at": "2026-12-20T14:17:04.580008+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.883639+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 148647,
-      "pushed_at": "2026-12-20T06:03:36Z",
+      "stars": 149328,
+      "pushed_at": "2026-12-24T03:47:16Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -11183,10 +11183,11 @@
       "source": "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}",
       "also_seen_in": [
         "search:topic:self-hosted stars:>2000 archived:false pushed:>{days_ago:30}",
-        "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}"
+        "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}",
+        "trending:daily/typescript"
       ],
       "enqueued_at": "2026-11-25T14:09:42.324146+00:00",
-      "metadata_synced_at": "2026-12-24T18:38:33.580666+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.885602+00:00",
       "state": "candidate",
       "license": "NOASSERTION",
       "archived": false,
@@ -11608,7 +11609,7 @@
       "id": "SR-0344",
       "subject": "Leonxlnx/cinetic",
       "html_url": "https://github.com/Leonxlnx/cinetic",
-      "source": "trending:daily/all",
+      "source": "trending:weekly/all",
       "also_seen_in": [
         "search:topic:claude-code stars:>50 archived:false",
         "trending:weekly/typescript",
@@ -11616,7 +11617,7 @@
         "trending:daily/typescript"
       ],
       "enqueued_at": "2026-11-27T00:32:10.168025+00:00",
-      "metadata_synced_at": "2026-12-24T18:38:33.581296+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.886131+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -16556,6 +16557,38 @@
       "history": [
         {
           "at": "2026-12-24T18:38:33.585791+00:00",
+          "event": "enqueued",
+          "by": "worklens-bot",
+          "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
+        }
+      ]
+    },
+    {
+      "id": "SR-0495",
+      "subject": "t3dotgg/tstack",
+      "html_url": "https://github.com/t3dotgg/tstack",
+      "source": "trending:weekly/python",
+      "also_seen_in": [],
+      "enqueued_at": "2026-12-25T11:27:38.887160+00:00",
+      "metadata_synced_at": "2026-12-25T11:27:38.887160+00:00",
+      "state": "candidate",
+      "license": "MIT",
+      "archived": false,
+      "stars": 5447,
+      "pushed_at": "2026-12-14T05:15:08Z",
+      "checks": {
+        "license_declared": {
+          "status": "pass",
+          "evidence": "GitHub API：license.spdx_id=MIT",
+          "checked_at": "2026-12-25T11:27:38.887160+00:00",
+          "by": "worklens-bot"
+        }
+      },
+      "risk_flags": [],
+      "trial": null,
+      "history": [
+        {
+          "at": "2026-12-25T11:27:38.887160+00:00",
           "event": "enqueued",
           "by": "worklens-bot",
           "note": "从 discoveries.json 自动入队（Skill 分类，仅公开元数据）"
