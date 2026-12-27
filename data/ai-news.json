@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:15:36.471253+00:00",
+  "generated_at": "2026-12-27T20:32:52.760747+00:00",
   "items": [
     {
       "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -3745,16 +3745,14 @@
   "source_status": {
     "AI News Aggregator": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 50,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "GitHub Releases · LangChain": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 10,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
@@ -3762,39 +3760,35 @@
     "GitHub Releases · OpenAI Python": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 10,
       "fetched_at": "2026-12-24T00:08:06.148406+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "Hacker News": {
-      "ok": false,
-      "degraded": true,
-      "cached": true,
-      "count": 1,
-      "error": "source returned an empty parsed result",
-      "fetched_at": "2026-12-26T14:50:16.957845+00:00"
-    },
-    "Lobsters": {
       "ok": true,
       "cached": false,
       "not_modified": false,
+      "count": 1,
+      "fetched_at": "2026-12-27T20:32:52.760747+00:00",
+      "checked_at": "2026-12-27T20:32:52.760747+00:00"
+    },
+    "Lobsters": {
+      "ok": true,
+      "cached": true,
       "count": 25,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "OpenAI News": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 50,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "Google Developers Blog": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 20,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
@@ -3802,7 +3796,6 @@
     "AWS Machine Learning Blog": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 20,
       "fetched_at": "2026-12-25T11:27:28.549516+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
@@ -3810,23 +3803,20 @@
     "NVIDIA Developer Blog": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 30,
       "fetched_at": "2026-12-22T19:03:52.624856+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "Cloudflare AI": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 20,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "GitHub Blog": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 10,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
@@ -3834,23 +3824,20 @@
     "Stack Overflow Blog": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 40,
       "fetched_at": "2026-12-26T14:50:16.957845+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "OSV.dev": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 30,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
     },
     "CISA KEV": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 40,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-27T15:15:36.471253+00:00"
@@ -5006,9 +4993,9 @@
     "Hacker News": {
       "items": [
         {
-          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "published_at": "2026-12-26T06:21:09Z",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "published_at": "2026-12-27T15:01:07Z",
           "site_name": "Hacker News",
           "source": [
             "Hacker News"
@@ -5019,15 +5006,15 @@
             "community"
           ],
           "metadata": {
-            "hn_id": 51058031,
-            "score": 120,
-            "comments": 135
+            "hn_id": 51074534,
+            "score": 144,
+            "comments": 173
           },
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-26T14:50:16.957845+00:00",
-      "checked_at": "2026-12-26T14:50:16.957845+00:00",
+      "fetched_at": "2026-12-27T20:32:52.760747+00:00",
+      "checked_at": "2026-12-27T20:32:52.760747+00:00",
       "config_hash": "dab31b3ea2d6e110"
     },
     "Lobsters": {
