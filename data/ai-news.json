@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:52:08.032602+00:00",
+  "generated_at": "2026-12-29T02:54:43.430029+00:00",
   "items": [
     {
       "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -3745,8 +3745,7 @@
   "source_status": {
     "AI News Aggregator": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 50,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
@@ -3754,7 +3753,6 @@
     "GitHub Releases · LangChain": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 10,
       "fetched_at": "2026-12-27T15:15:36.471253+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
@@ -3762,46 +3760,42 @@
     "GitHub Releases · OpenAI Python": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 10,
       "fetched_at": "2026-12-24T00:08:06.148406+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "Hacker News": {
       "ok": true,
-      "cached": true,
-      "count": 1,
-      "fetched_at": "2026-12-27T20:32:52.760747+00:00",
-      "checked_at": "2026-12-27T20:32:52.760747+00:00"
+      "cached": false,
+      "not_modified": false,
+      "count": 2,
+      "fetched_at": "2026-12-29T02:54:43.430029+00:00",
+      "checked_at": "2026-12-29T02:54:43.430029+00:00"
     },
     "Lobsters": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 25,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "OpenAI News": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 50,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "Google Developers Blog": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 20,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "AWS Machine Learning Blog": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 20,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
@@ -3809,47 +3803,41 @@
     "NVIDIA Developer Blog": {
       "ok": true,
       "cached": true,
-      "not_modified": true,
       "count": 30,
       "fetched_at": "2026-12-22T19:03:52.624856+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "Cloudflare AI": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 20,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "GitHub Blog": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 10,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "Stack Overflow Blog": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 40,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "OSV.dev": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 30,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
     },
     "CISA KEV": {
       "ok": true,
-      "cached": false,
-      "not_modified": false,
+      "cached": true,
       "count": 40,
       "fetched_at": "2026-12-28T18:52:08.032602+00:00",
       "checked_at": "2026-12-28T18:52:08.032602+00:00"
@@ -4997,9 +4985,9 @@
     "Hacker News": {
       "items": [
         {
-          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "published_at": "2026-12-27T15:01:07Z",
+          "title": "Fraude – Anthropic Wall of Shame",
+          "url": "https://edison-land.github.io/fraude?lang=en",
+          "published_at": "2026-12-28T20:39:57Z",
           "site_name": "Hacker News",
           "source": [
             "Hacker News"
@@ -5010,15 +4998,35 @@
             "community"
           ],
           "metadata": {
-            "hn_id": 51074534,
-            "score": 144,
-            "comments": 173
+            "hn_id": 51093899,
+            "score": 422,
+            "comments": 87
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "published_at": "2026-12-28T12:36:17Z",
+          "site_name": "Hacker News",
+          "source": [
+            "Hacker News"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [
+            "community"
+          ],
+          "metadata": {
+            "hn_id": 51086611,
+            "score": 1866,
+            "comments": 543
           },
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-27T20:32:52.760747+00:00",
-      "checked_at": "2026-12-27T20:32:52.760747+00:00",
+      "fetched_at": "2026-12-29T02:54:43.430029+00:00",
+      "checked_at": "2026-12-29T02:54:43.430029+00:00",
       "config_hash": "dab31b3ea2d6e110"
     },
     "Lobsters": {
