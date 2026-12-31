@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T05:57:24.080258+00:00",
+  "generated_at": "2026-12-31T16:14:18.662855+00:00",
   "policy": {
     "auto_install": false,
     "human_gate": "candidate 之后的所有流转必须由真人记录 decided_by、时间与理由",
@@ -1168,19 +1168,19 @@
       "id": "SR-0029",
       "subject": "NVIDIA/SkillSpector",
       "html_url": "https://github.com/NVIDIA/SkillSpector",
-      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "source": "trending:daily/python",
       "also_seen_in": [
         "trending:weekly/python",
         "search:topic:claude-code stars:>50 archived:false",
         "search:topic:mcp stars:>100 archived:false pushed:>{days_ago:30}"
       ],
       "enqueued_at": "2026-10-27T06:17:02.801000+00:00",
-      "metadata_synced_at": "2026-12-17T20:29:17.414030+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.653065+00:00",
       "state": "candidate",
       "license": "Apache-2.0",
       "archived": false,
-      "stars": 29956,
-      "pushed_at": "2026-12-17T19:51:12Z",
+      "stars": 31348,
+      "pushed_at": "2026-12-31T05:20:12Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -1371,12 +1371,12 @@
         "trending:weekly/all"
       ],
       "enqueued_at": "2026-10-29T05:25:53.600350+00:00",
-      "metadata_synced_at": "2026-12-19T19:41:59.784145+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.649996+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 340837,
-      "pushed_at": "2026-12-18T17:52:18Z",
+      "stars": 346497,
+      "pushed_at": "2026-12-31T01:49:58Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -2796,12 +2796,12 @@
         "trending:weekly/typescript"
       ],
       "enqueued_at": "2026-10-29T12:10:02.309952+00:00",
-      "metadata_synced_at": "2026-12-24T18:38:33.579825+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.652226+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 44948,
-      "pushed_at": "2026-12-23T06:25:26Z",
+      "stars": 45932,
+      "pushed_at": "2026-12-29T10:14:17Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -4991,10 +4991,11 @@
       "html_url": "https://github.com/bytedance/deer-flow",
       "source": "search:topic:llm stars:>1000 archived:false pushed:>{days_ago:14}",
       "also_seen_in": [
-        "trending:daily/python"
+        "trending:daily/python",
+        "trending:weekly/python"
       ],
       "enqueued_at": "2026-11-02T08:06:59.240789+00:00",
-      "metadata_synced_at": "2026-12-31T05:57:24.068575+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.651147+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
@@ -7797,15 +7798,15 @@
       "id": "SR-0228",
       "subject": "coreyhaines31/marketingskills",
       "html_url": "https://github.com/coreyhaines31/marketingskills",
-      "source": "search:topic:agent-skills stars:>50 archived:false",
+      "source": "trending:daily/all",
       "also_seen_in": [],
       "enqueued_at": "2026-11-09T18:39:47.619225+00:00",
-      "metadata_synced_at": "2026-12-17T20:29:17.412802+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.651706+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 66899,
-      "pushed_at": "2026-12-17T20:00:15Z",
+      "stars": 70324,
+      "pushed_at": "2026-12-29T08:53:44Z",
       "checks": {
         "license_declared": {
           "status": "pass",
@@ -11628,11 +11629,11 @@
         "trending:daily/typescript"
       ],
       "enqueued_at": "2026-11-27T00:32:10.168025+00:00",
-      "metadata_synced_at": "2026-12-30T15:57:23.545886+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.653818+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 16226,
+      "stars": 16773,
       "pushed_at": "2026-12-26T18:28:23Z",
       "checks": {
         "license_declared": {
@@ -14453,14 +14454,14 @@
       "id": "SR-0430",
       "subject": "Jakeschincariol/youtube-agent-skill",
       "html_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
-      "source": "trending:daily/python",
+      "source": "trending:weekly/python",
       "also_seen_in": [],
       "enqueued_at": "2026-12-15T04:55:48.613963+00:00",
-      "metadata_synced_at": "2026-12-29T12:14:55.645241+00:00",
+      "metadata_synced_at": "2026-12-31T16:14:18.654191+00:00",
       "state": "candidate",
       "license": "MIT",
       "archived": false,
-      "stars": 12380,
+      "stars": 12749,
       "pushed_at": "2026-09-16T13:32:08Z",
       "checks": {
         "license_declared": {
