@@ -1,6 +1,32 @@
 {
-  "generated_at": "2027-01-01T01:20:07.789383+00:00",
+  "generated_at": "2027-01-01T12:33:03.524155+00:00",
   "items": [
+    {
+      "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+      "published_at": "2026-12-31T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2026-160777",
+        "aliases": [
+          "CVE-2026-160777"
+        ],
+        "vendor": "Halo Service Solutions",
+        "product": "HaloPSA",
+        "due_date": "2027-01-03",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
     {
       "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
@@ -543,266 +569,6 @@
         "vendor": "Apple",
         "product": "iOS and iPadOS",
         "due_date": "2026-12-25",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-152070",
-        "aliases": [
-          "CVE-2026-152070"
-        ],
-        "vendor": "Acronis",
-        "product": "Acronis Backup",
-        "due_date": "2027-01-01",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-152079",
-        "aliases": [
-          "CVE-2026-152079"
-        ],
-        "vendor": "Acronis",
-        "product": "Acronis Backup",
-        "due_date": "2027-01-01",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-146888",
-        "aliases": [
-          "CVE-2026-146888"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-146879",
-        "aliases": [
-          "CVE-2026-146879"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-146868",
-        "aliases": [
-          "CVE-2026-146868"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab and MiVoice",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-146859",
-        "aliases": [
-          "CVE-2026-146859"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab SQL Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-146857",
-        "aliases": [
-          "CVE-2026-146857"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-155117",
-        "aliases": [
-          "CVE-2026-155117"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-155111",
-        "aliases": [
-          "CVE-2026-155111"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
-        "known_ransomware": "Unknown"
-      },
-      "also_seen_in": []
-    },
-    {
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112",
-      "published_at": "2026-12-18T00:00:00Z",
-      "site_name": "CISA",
-      "source": [
-        "CISA KEV"
-      ],
-      "category": "security",
-      "priority": "P0",
-      "tags": [
-        "security",
-        "known-exploited"
-      ],
-      "metadata": {
-        "id": "CVE-2026-155112",
-        "aliases": [
-          "CVE-2026-155112"
-        ],
-        "vendor": "Mitel",
-        "product": "MiCollab",
-        "due_date": "2026-12-21",
         "known_ransomware": "Unknown"
       },
       "also_seen_in": []
@@ -1792,6 +1558,98 @@
       "also_seen_in": []
     },
     {
+      "title": "DrayTek Multiple Vigor Routers OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15415",
+      "published_at": "2024-09-30T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2020-15415",
+        "aliases": [
+          "CVE-2020-15415"
+        ],
+        "vendor": "DrayTek",
+        "product": "Multiple Vigor Routers",
+        "due_date": "2024-10-21",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "System Information Library for Node.JS Command Injection",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2021-21315",
+      "published_at": "2022-01-18T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2021-21315",
+        "aliases": [
+          "CVE-2021-21315"
+        ],
+        "vendor": "Npm package",
+        "product": "System Information Library for Node.JS",
+        "due_date": "2022-02-01",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "Docker Desktop Community Edition Privilege Escalation Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2019-15752",
+      "published_at": "2021-11-03T00:00:00Z",
+      "site_name": "CISA",
+      "source": [
+        "CISA KEV"
+      ],
+      "category": "security",
+      "priority": "P0",
+      "tags": [
+        "security",
+        "known-exploited"
+      ],
+      "metadata": {
+        "id": "CVE-2019-15752",
+        "aliases": [
+          "CVE-2019-15752"
+        ],
+        "vendor": "Docker",
+        "product": "Desktop Community Edition",
+        "due_date": "2022-05-03",
+        "known_ransomware": "Unknown"
+      },
+      "also_seen_in": []
+    },
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+      "published_at": "2026-12-31T17:56:15Z",
+      "site_name": "AWS Machine Learning",
+      "source": [
+        "AWS Machine Learning Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
       "published_at": "2026-12-30T23:30:18Z",
@@ -2300,20 +2158,6 @@
       "site_name": "Cloudflare",
       "source": [
         "Cloudflare AI"
-      ],
-      "category": "ai",
-      "priority": "P1",
-      "tags": [],
-      "metadata": {},
-      "also_seen_in": []
-    },
-    {
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-      "published_at": "2026-12-22T16:48:34Z",
-      "site_name": "AWS Machine Learning",
-      "source": [
-        "AWS Machine Learning Blog"
       ],
       "category": "ai",
       "priority": "P1",
@@ -3740,118 +3584,216 @@
       "tags": [],
       "metadata": {},
       "also_seen_in": []
+    },
+    {
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+      "published_at": "2026-12-03T18:00:00Z",
+      "site_name": "NVIDIA Developer",
+      "source": [
+        "NVIDIA Developer Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+      "published_at": "2026-12-03T17:56:44Z",
+      "site_name": "NVIDIA Developer",
+      "source": [
+        "NVIDIA Developer Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+      "published_at": "2026-12-03T15:00:00Z",
+      "site_name": "NVIDIA Developer",
+      "source": [
+        "NVIDIA Developer Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published_at": "2026-12-03T14:00:00Z",
+      "site_name": "OpenAI",
+      "source": [
+        "OpenAI News"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00Z",
+      "site_name": "OpenAI",
+      "source": [
+        "OpenAI News"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
+    },
+    {
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b",
+      "published_at": "2026-12-02T18:00:00Z",
+      "site_name": "NVIDIA Developer",
+      "source": [
+        "NVIDIA Developer Blog"
+      ],
+      "category": "ai",
+      "priority": "P1",
+      "tags": [],
+      "metadata": {},
+      "also_seen_in": []
     }
   ],
   "source_status": {
     "AI News Aggregator": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 50,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "GitHub Releases · LangChain": {
       "ok": true,
       "cached": true,
+      "not_modified": true,
       "count": 10,
       "fetched_at": "2026-12-29T22:07:22.649891+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "GitHub Releases · OpenAI Python": {
       "ok": true,
       "cached": true,
+      "not_modified": true,
       "count": 10,
       "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "Hacker News": {
-      "ok": true,
+      "ok": false,
+      "degraded": true,
       "cached": true,
       "count": 3,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "error": "source returned an empty parsed result",
+      "fetched_at": "2026-12-31T05:57:08.481247+00:00"
     },
     "Lobsters": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 25,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "OpenAI News": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 50,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "Google Developers Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 20,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "AWS Machine Learning Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 20,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "NVIDIA Developer Blog": {
       "ok": true,
       "cached": true,
+      "not_modified": true,
       "count": 30,
       "fetched_at": "2026-12-22T19:03:52.624856+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "Cloudflare AI": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 20,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "GitHub Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 10,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "Stack Overflow Blog": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 40,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "OSV.dev": {
       "ok": true,
-      "cached": true,
+      "cached": false,
+      "not_modified": false,
       "count": 30,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     },
     "CISA KEV": {
       "ok": true,
-      "cached": true,
-      "count": 40,
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00"
+      "cached": false,
+      "not_modified": false,
+      "count": 34,
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00"
     }
   },
   "source_cache": {
     "AI News Aggregator": {
       "items": [
         {
-          "title": "突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆",
-          "url": "https://aiera.com.cn/asi-post.html?id=130539",
-          "published_at": "2026-12-31T08:05:24Z",
-          "site_name": "新智元",
+          "title": "25 个官方 MCP 还没开口就烧 31 万 Token，乱截断反而贵 13.27%：Coding Agent 上下文与 KV 缓存避坑实测",
+          "url": "https://juejin.cn/post/7724586589321773099",
+          "published_at": "2027-01-01T04:34:44.201000Z",
+          "site_name": "NewsNow",
           "source": [
-            "新智元"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -3860,12 +3802,12 @@
           "also_seen_in": []
         },
         {
-          "title": "谷歌芯片追击英伟达！7000亿AI算力星战开打",
-          "url": "https://aiera.com.cn/asi-post.html?id=130499",
-          "published_at": "2026-12-31T08:04:29Z",
-          "site_name": "新智元",
+          "title": "TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试",
+          "url": "https://juejin.cn/post/7725032982894411810",
+          "published_at": "2027-01-01T04:34:44.201000Z",
+          "site_name": "NewsNow",
           "source": [
-            "新智元"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -3874,12 +3816,12 @@
           "also_seen_in": []
         },
         {
-          "title": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
-          "url": "https://aiera.com.cn/asi-post.html?id=130475",
-          "published_at": "2026-12-31T08:03:38Z",
-          "site_name": "新智元",
+          "title": "为什么 AI Code Review 的「通过率」不能当质量指标？两台 AI 裁判审 60 个 Diff 分歧过半（附双模型盲审实测）",
+          "url": "https://juejin.cn/post/7724651946582114367",
+          "published_at": "2027-01-01T04:34:44.201000Z",
+          "site_name": "NewsNow",
           "source": [
-            "新智元"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -3888,12 +3830,12 @@
           "also_seen_in": []
         },
         {
-          "title": "突发：数学「大一统理论」或已被AI彻底攻克！",
-          "url": "https://aiera.com.cn/asi-post.html?id=130431",
-          "published_at": "2026-12-31T08:02:46Z",
-          "site_name": "新智元",
+          "title": "C 盘一夜少了 34 GB、抓包里翻出自家源码：AI Agent 的\"远程操控\"和代码上传，其实是三条不同的链路",
+          "url": "https://juejin.cn/post/7724645915449393167",
+          "published_at": "2027-01-01T04:34:44.201000Z",
+          "site_name": "NewsNow",
           "source": [
-            "新智元"
+            "juejin"
           ],
           "category": "ai",
           "priority": "P2",
@@ -3902,12 +3844,12 @@
           "also_seen_in": []
         },
         {
-          "title": "赶超Skydive！全球首个原生全双工Agent模型开源，国产AI竟能塞进iPad？",
-          "url": "https://aiera.com.cn/asi-post.html?id=130410",
-          "published_at": "2026-12-31T08:02:13Z",
-          "site_name": "新智元",
+          "title": "2027年股市展望：很大程度上取决于AI、企业盈利、通胀——当然还有美联储 - Investor's Business Daily",
+          "url": "https://www.investors.com/news/stock-market-outlook-2027-ai-earnings-inflation-federal-reserve",
+          "published_at": "2027-01-01T04:12:45.327000Z",
+          "site_name": "Buzzing",
           "source": [
-            "新智元"
+            "www.investors.com"
           ],
           "category": "ai",
           "priority": "P2",
@@ -3916,9 +3858,110 @@
           "also_seen_in": []
         },
         {
-          "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-          "url": "https://mp.weixin.qq.com/s/6X2znWKN-CbRklf2smMVjw",
-          "published_at": "2026-12-31T02:14:05Z",
+          "title": "失控的不是 AI，而是它的 CEO 们",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "published_at": "2027-01-01T03:40:37.175000Z",
+          "site_name": "TechURLs",
+          "source": [
+            "Hacker News",
+            "broligarchy.substack.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": [
+            "broligarchy.substack.com"
+          ]
+        },
+        {
+          "title": "Meta AI负责人就其关于AI与人类员工的言论向同事道歉",
+          "url": "https://nytimes.visitlink.me/9B9Ap8",
+          "published_at": "2027-01-01T03:08:28.969000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "nytimes.visitlink.me"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Tell HN: 一个冒充人类（Sara）的 AI 害我错过了航班，还撒了谎",
+          "url": "https://news.ycombinator.com/item?id=51142296",
+          "published_at": "2027-01-01T03:08:28.954000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "news.ycombinator.com"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Warp 开源 Open Factory Spec：用代码定义 Agent 软件工厂，跑通蓝图编排、自动质检与提 PR 自进化\r\n\r\nWarp 团队 @BHolmesDev 正式推出 Warp Facto...",
+          "url": "https://x.com/shao__meng/status/2138834652475589021",
+          "published_at": "2027-01-01T03:08:13Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "meng shao(@shao__meng)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "今天早上醒来突然想到一件事：如果现在 AI Coding 都是许愿式的，直接跟 Coding Agent 许愿 100x 提升优化。。\r\n\r\n那个人收入（不包括兼职或全职给公司工作的收入）是不是也可以这样...",
+          "url": "https://x.com/shao__meng/status/2138825596809658634",
+          "published_at": "2027-01-01T02:32:14Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "meng shao(@shao__meng)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "See the following Help Center articles for more details on the two incidents:\r\n\r\nRemoving a fraud prev...",
+          "url": "https://x.com/AnthropicAI/status/2138823726552809906",
+          "published_at": "2027-01-01T02:24:48Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "Anthropic(@AnthropicAI)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "烧掉数万亿 Token、数百 Agent 连跑周：Cursor“从零写浏览器”，",
+          "url": "https://mp.weixin.qq.com/s/aXhDQk7Wxa6rZg4ms0I3Tg",
+          "published_at": "2027-01-01T02:14:55Z",
+          "site_name": "微信公众号",
+          "source": [
+            "前端之巅"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "先用AI攻击自己”：AI黑客疯狂扫荡企业，腾讯云专家出招",
+          "url": "https://mp.weixin.qq.com/s/RGvxEaVnlYCBU1900s7Ayw",
+          "published_at": "2027-01-01T02:14:04Z",
           "site_name": "微信公众号",
           "source": [
             "AI前线"
@@ -3930,96 +3973,12 @@
           "also_seen_in": []
         },
         {
-          "title": "AI输入法，回归最纯粹的效率之争",
-          "url": "https://mp.weixin.qq.com/s/ztFX3bZ-zuQyXwCdQ32nzw",
-          "published_at": "2026-12-31T01:42:20Z",
-          "site_name": "微信公众号",
-          "source": [
-            "阑夕"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "24小时在线、不限次点评，粉笔用AI重做公考面试培训|甲子光年",
-          "url": "https://mp.weixin.qq.com/s/OTfO-hNB3BLjWtcKlfAwcA",
-          "published_at": "2026-12-31T01:18:41Z",
-          "site_name": "微信公众号",
-          "source": [
-            "甲子光年"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "HDD·上海站HarmonyOS创新论坛I从Al Coding到AI辅助故障定位，….",
-          "url": "https://mp.weixin.qq.com/s/Gjq7BIYGjFsKfemVAZFqbw",
-          "published_at": "2026-12-31T01:06:13Z",
-          "site_name": "微信公众号",
-          "source": [
-            "人人都是产品经理"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "AI越便宜，企业的安全支出越贵",
-          "url": "https://mp.weixin.qq.com/s/yKB5GV48duzro1aMv4Klsw",
-          "published_at": "2026-12-31T00:59:24Z",
-          "site_name": "微信公众号",
-          "source": [
-            "钛媒体"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "删掉九成视觉Token，驾驶大模型还能理解路况吗？DriveSink 给出新...",
-          "url": "https://mp.weixin.qq.com/s/YtokOnecq8xhjdYAuO4Ejw",
-          "published_at": "2026-12-31T00:46:06Z",
-          "site_name": "微信公众号",
-          "source": [
-            "计算机视觉life"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的...",
-          "url": "https://mp.weixin.qq.com/s/gJAKUrOJSmFNSYmN61vmeA",
-          "published_at": "2026-12-31T00:37:09Z",
-          "site_name": "微信公众号",
-          "source": [
-            "华尔街见闻"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "英国被敦促放宽财政规则，并以190亿美元支持AI建设",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-urged-to-ease-fiscal-rules-and-back-ai-with-15-billion-build",
-          "published_at": "2026-12-31T00:29:40.240000Z",
+          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
+          "url": "https://cozec.github.io/silentdiff",
+          "published_at": "2027-01-01T02:04:31.542000Z",
           "site_name": "Buzzing",
           "source": [
-            "www.bloomberg.com"
+            "cozec.github.io"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4028,93 +3987,9 @@
           "also_seen_in": []
         },
         {
-          "title": "中国股市以惨淡一年收官，AI热潮消退，支出落后",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
-          "published_at": "2026-12-31T00:29:40.237000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.bloomberg.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Tibo 澄清了，并不是 GPT-6.3 Astra 降智或者路由到 Luna，而是用 Luna 来生成标题和其他一些小任务。类似于 Claude Code 一直用 Haiku 做这些事情。\r\n\r\n这应该...",
-          "url": "https://x.com/dotey/status/2138428461983133856",
-          "published_at": "2026-12-31T00:14:10Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "宝玉(@dotey)"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "workflou - AI 编写了你的应用。现在看看它是如何运行的。",
-          "url": "https://www.producthunt.com/r/23QBKC22D5G4ZV",
-          "published_at": "2026-12-31T00:13:50.950000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.producthunt.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Coding Agent跨界杀疯了：OpenAl华人研究员用一行代码攻克灵巧...",
-          "url": "https://mp.weixin.qq.com/s/j6h1AO1uImDXQPHJDb459A",
-          "published_at": "2026-12-31T00:04:16Z",
-          "site_name": "微信公众号",
-          "source": [
-            "InfoQ"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "走出Agent 试点之后，企业Al 正在换一种活法",
-          "url": "https://mp.weixin.qq.com/s/ENd_ecFRzLD8jmoBY9o7BA",
-          "published_at": "2026-12-31T00:04:16Z",
-          "site_name": "微信公众号",
-          "source": [
-            "InfoQ"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "把百万上下文显存压到几十 MiB?HorizonKV 在 MLX 与 yLLM 上实测",
-          "url": "https://mp.weixin.qq.com/s/2mwxYMn48auj15lShDsGFg",
-          "published_at": "2026-12-31T00:04:16Z",
-          "site_name": "微信公众号",
-          "source": [
-            "InfoQ"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "LangChain 工程副总裁：一半 Claude Code 支出没变成 PR，研发管理者该问的 5 个 ROI 问题\r\n\r\n2026 年企业在 AI Coding 上的投入已达 340 亿美元，成为许多...",
-          "url": "https://x.com/shao__meng/status/2138425054144925719",
-          "published_at": "2026-12-31T00:00:37Z",
+          "title": "Box CEO Aaron Levie 拆解 2027 企业级 AI 8 大趋势\r\n\r\nBox CEO @levie 站在企业级软件一线，给出了 2027 年企业 AI 落地的 8 个核心判断，重点聚焦 ...",
+          "url": "https://x.com/shao__meng/status/2138818240587731177",
+          "published_at": "2027-01-01T02:03:00Z",
           "site_name": "OPML RSS",
           "source": [
             "meng shao(@shao__meng)"
@@ -4126,12 +4001,12 @@
           "also_seen_in": []
         },
         {
-          "title": "Show HN: 在 VAX 上进行 LLM 推理",
-          "url": "https://github.com/dboreham/vaxllm",
-          "published_at": "2026-12-30T23:57:45.506000Z",
-          "site_name": "Buzzing",
+          "title": "Addy Osmani的一个非常好的经验：如果在 agent 改完以后， review 的时发现了一个新的 bug，我们常见做法就是你帮我把它修掉，这里他说不要只让 agent 修好，还要问它自己的测...",
+          "url": "https://x.com/vikingmute/status/2138817728479998261",
+          "published_at": "2027-01-01T02:00:58Z",
+          "site_name": "OPML RSS",
           "source": [
-            "github.com"
+            "Viking(@vikingmute)"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4140,12 +4015,12 @@
           "also_seen_in": []
         },
         {
-          "title": "深度|「安娜」绝非受害者，她是AI垄断知识的帮凶",
-          "url": "https://mp.weixin.qq.com/s/OqhxZfPafHY9gUgX0HGTIw",
-          "published_at": "2026-12-30T23:56:36Z",
+          "title": "整个世界都已经Agent 化了，本月值得关注的12 款 AI 产品",
+          "url": "https://mp.weixin.qq.com/s/SAfMb0-C0MdOTfeW8dDzLQ",
+          "published_at": "2027-01-01T02:00:51Z",
           "site_name": "微信公众号",
           "source": [
-            "爱范儿"
+            "FounderPark"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4154,9 +4029,37 @@
           "also_seen_in": []
         },
         {
-          "title": "斯坦福大学 HAI 年度研究：调研 1131 名 https://t.co/gMLFgGi0HY 用户发现，AI 伴侣或让脆弱人群越聊越孤独\r\n\r\nStanford HAI 盘点了 2026 年阅读量最高...",
-          "url": "https://x.com/shao__meng/status/2138422227150455260",
-          "published_at": "2026-12-30T23:49:23Z",
+          "title": "1299万大学毕业生遇上AI，如何找到第一份工作?",
+          "url": "https://mp.weixin.qq.com/s/DBpunwUkQPK7Reeota6Akg",
+          "published_at": "2027-01-01T01:57:55Z",
+          "site_name": "微信公众号",
+          "source": [
+            "财经杂志"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "黑客用AI找漏洞，全球多家银行收紧AI代理",
+          "url": "https://mp.weixin.qq.com/s/9t5-rRz7zX9sv8pfj-fkgw",
+          "published_at": "2027-01-01T01:57:55Z",
+          "site_name": "微信公众号",
+          "source": [
+            "财经杂志"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Sebastian Raschka 发布「The State of LLMs 2026」：复盘 98 次开源发布、架构效率革命与 2027 五大预测\r\n\r\n著名机器学习作者 Sebastian Rasch...",
+          "url": "https://x.com/shao__meng/status/2138816584848470113",
+          "published_at": "2027-01-01T01:56:25Z",
           "site_name": "OPML RSS",
           "source": [
             "meng shao(@shao__meng)"
@@ -4168,166 +4071,12 @@
           "also_seen_in": []
         },
         {
-          "title": "AI设计出了一批蛋白质，有望用于修复骨骼和制造芯片",
-          "url": "https://mp.weixin.qq.com/s/mMTMxuuNyJ3PhrEdPH1Mlg",
-          "published_at": "2026-12-30T23:40:24Z",
-          "site_name": "微信公众号",
-          "source": [
-            "DeepTech深科技"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "赶超Skydive！全球首个原生全双工Agent模型开源，国产Al竟能塞...",
-          "url": "https://mp.weixin.qq.com/s/vLDsW2PC63YY52rmOh9npQ",
-          "published_at": "2026-12-30T23:38:07Z",
-          "site_name": "微信公众号",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
-          "url": "https://mp.weixin.qq.com/s/PjtOSiobLL_HqlEhAFqAoA",
-          "published_at": "2026-12-30T23:38:07Z",
-          "site_name": "微信公众号",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "突发：数学「大一统理论」或已被AI彻底攻克！",
-          "url": "https://mp.weixin.qq.com/s/wGWfwvK5ozHkIbcjlmCOkg",
-          "published_at": "2026-12-30T23:38:07Z",
-          "site_name": "微信公众号",
-          "source": [
-            "新智元"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "这个提示词真好\r\n“找到世界上最优秀的解决方案，再好100倍”\r\n\r\n立马解决了Bot指挥台侧边栏只是竖列显示bot数量有限的问题\r\n\r\nOrca插件：Bot指挥台又升级啦哈哈",
-          "url": "https://x.com/PMbackttfuture/status/2138418943199166555",
-          "published_at": "2026-12-30T23:36:20Z",
-          "site_name": "OPML RSS",
-          "source": [
-            "AI产品黄叔(@PMbackttfuture)"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "边看、边听、边说，还能边干活，实时交互AI又有了新玩法|实测面...",
-          "url": "https://mp.weixin.qq.com/s/H9sDqDr0UXhBaUO24UQY_w",
-          "published_at": "2026-12-30T23:33:23Z",
-          "site_name": "微信公众号",
-          "source": [
-            "APPSO"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "AI学术打假时代来了，连诺奖得主都被公开处刑",
-          "url": "https://mp.weixin.qq.com/s/7VUjJHGD_KYYgbhn-eNnZg",
-          "published_at": "2026-12-30T23:33:23Z",
-          "site_name": "微信公众号",
-          "source": [
-            "APPSO"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "真闹心！最强Gemini 被「零元购」了，2026年AI圈迎来荒诞收尾",
-          "url": "https://mp.weixin.qq.com/s/WUwsABnHCppJgVs-qQS-iA",
-          "published_at": "2026-12-30T23:33:23Z",
-          "site_name": "微信公众号",
-          "source": [
-            "APPSO"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "吴晓波：AI闪耀中国2026（年度演讲全文）",
-          "url": "https://mp.weixin.qq.com/s/R0ZIg7U9JbQ8S1f_kHLnUg",
-          "published_at": "2026-12-30T23:32:03Z",
-          "site_name": "微信公众号",
-          "source": [
-            "刘润"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "ViralDrop AI",
-          "url": "https://www.producthunt.com/products/viraldrop-ai",
-          "published_at": "2026-12-30T23:29:21.390000Z",
-          "site_name": "NewsNow",
-          "source": [
-            "producthunt"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-          "url": "https://sspai.com/post/121442",
-          "published_at": "2026-12-30T23:29:21.390000Z",
-          "site_name": "NewsNow",
-          "source": [
-            "sspai"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "据称，意大利初创公司 Domyn 最后一刻竞标 AI 超级工厂",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
-          "published_at": "2026-12-30T23:26:37.635000Z",
+          "title": "免费 AI 推荐",
+          "url": "https://news.ycombinator.com/item?id=51141577",
+          "published_at": "2027-01-01T01:48:32.826000Z",
           "site_name": "Buzzing",
           "source": [
-            "www.bloomberg.com"
+            "news.ycombinator.com"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4336,12 +4085,12 @@
           "also_seen_in": []
         },
         {
-          "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-          "url": "https://mp.weixin.qq.com/s/GNegNftLG_tE4i-7w7BEcw",
-          "published_at": "2026-12-30T23:23:53Z",
-          "site_name": "微信公众号",
+          "title": "Grok 5 Beta 发布：1.8T 参数 11 天训成，工程与性价比刷新前沿，不限制 AI 研发用途\r\n\r\n美国时间 26 年最后一模，中国时间 27 年第一模！我的 Cursor 和 Grok Bo...",
+          "url": "https://x.com/shao__meng/status/2138812216644411881",
+          "published_at": "2027-01-01T01:39:04Z",
+          "site_name": "OPML RSS",
           "source": [
-            "量子位"
+            "meng shao(@shao__meng)"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4350,51 +4099,9 @@
           "also_seen_in": []
         },
         {
-          "title": "AI靠支付漏洞从银行转走数百万，那我的钱包还安全吗。。。",
-          "url": "https://mp.weixin.qq.com/s/-HBg7Se6WiwwuJd5x9TTtA",
-          "published_at": "2026-12-30T23:21:39Z",
-          "site_name": "微信公众号",
-          "source": [
-            "差评"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
-          "url": "https://mp.weixin.qq.com/s/89EVRmdPhuokoQeIQ5ps5g",
-          "published_at": "2026-12-30T23:19:35Z",
-          "site_name": "微信公众号",
-          "source": [
-            "虎嗅App"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "AI为什么要造假、欺骗人类？",
-          "url": "https://mp.weixin.qq.com/s/nzZ5yuQ7dNrIa_bEsyZ3XA",
-          "published_at": "2026-12-30T23:19:35Z",
-          "site_name": "微信公众号",
-          "source": [
-            "虎嗅App"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "The Most Important Question of the Post-AI Era",
-          "url": "https://news.ycombinator.com/item?id=51126021",
-          "published_at": "2026-12-30T23:16:43Z",
+          "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "url": "https://news.ycombinator.com/item?id=51141341",
+          "published_at": "2027-01-01T01:22:38Z",
           "site_name": "NewsNow",
           "source": [
             "hackernews"
@@ -4406,12 +4113,26 @@
           "also_seen_in": []
         },
         {
-          "title": "36氪联合PureblueAl清蓝发布第四期「2026消费品牌AI推荐力名册」",
-          "url": "https://mp.weixin.qq.com/s/B90JLHh3xqrY4of2ZgfF7g",
-          "published_at": "2026-12-30T23:16:19Z",
+          "title": "Show HN: AI 在长篇内容编辑方面依然很差。我们解决了这个问题",
+          "url": "https://www.autoeditor.app/",
+          "published_at": "2027-01-01T01:16:33.504000Z",
+          "site_name": "Buzzing",
+          "source": [
+            "www.autoeditor.app"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "104款AI，谁更适合做科研？甲子指数来了！",
+          "url": "https://mp.weixin.qq.com/s/Ok00wgtQNDflwIUuAgmKcQ",
+          "published_at": "2027-01-01T01:15:32Z",
           "site_name": "微信公众号",
           "source": [
-            "36氪"
+            "甲子光年"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4420,68 +4141,130 @@
           "also_seen_in": []
         },
         {
-          "title": "Show HN: Tenshi AI SaaS 框架",
-          "url": "https://fabian7593.github.io/Tenshi-Website",
-          "published_at": "2026-12-30T22:54:57.811000Z",
+          "title": "AI应用越来越便宜，企业知识为什么越来越值钱？|甲子光年",
+          "url": "https://mp.weixin.qq.com/s/pr8covdZFy752Dz6Cp-ekQ",
+          "published_at": "2027-01-01T01:15:32Z",
+          "site_name": "微信公众号",
+          "source": [
+            "甲子光年"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Beyond LLMⅠ投资人对话在校生：高校科创沙龙回顾@浙大&清华",
+          "url": "https://mp.weixin.qq.com/s/8TFUyoASEKawlnkpPwPPJw",
+          "published_at": "2027-01-01T01:13:52Z",
+          "site_name": "微信公众号",
+          "source": [
+            "红杉汇"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "跳槽如何拿到2OK+的AI产品offer?求职建议准备到这个程度",
+          "url": "https://mp.weixin.qq.com/s/F6P35OfNkmNmvFYPYOBIEA",
+          "published_at": "2027-01-01T01:02:31Z",
+          "site_name": "微信公众号",
+          "source": [
+            "人人都是产品经理"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "用AI写PRD后，产品经理的返工反而更多了",
+          "url": "https://mp.weixin.qq.com/s/iaNa-tWjd8aoRxlK1ItB1g",
+          "published_at": "2027-01-01T01:02:31Z",
+          "site_name": "微信公众号",
+          "source": [
+            "人人都是产品经理"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "中国AI云，正改写算力规则",
+          "url": "https://mp.weixin.qq.com/s/_oMWROsuwe1zUmLhY8YyCQ",
+          "published_at": "2027-01-01T00:54:44Z",
+          "site_name": "微信公众号",
+          "source": [
+            "钛媒体"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "果汁龙头7.93亿跨界AI材料：安德利的扩产信披疑云与资本退出之局",
+          "url": "https://mp.weixin.qq.com/s/wo0TpzkPNyGiEluC4T2UDw",
+          "published_at": "2027-01-01T00:54:44Z",
+          "site_name": "微信公众号",
+          "source": [
+            "钛媒体"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "published_at": "2027-01-01T00:44:45.875000Z",
           "site_name": "Buzzing",
           "source": [
-            "fabian7593.github.io"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Show HN: Ry – Diet Pi，一个用 Rust 编写的单文件编程智能体",
-          "url": "https://github.com/kodareef5/ry",
-          "published_at": "2026-12-30T22:38:48.323000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "github.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Show HN: 估算任何 GitHub 仓库的 AI token 费用",
-          "url": "https://repobankroll.com/",
-          "published_at": "2026-12-30T22:38:47.938000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "repobankroll.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-          "url": "https://arxiv.org/abs/2612.40127",
-          "published_at": "2026-12-30T22:34:47Z",
-          "site_name": "Zeli",
-          "source": [
+            "www.science.org",
             "Hacker News · 24h最热"
           ],
           "category": "ai",
           "priority": "P2",
           "tags": [],
           "metadata": {},
-          "also_seen_in": []
+          "also_seen_in": [
+            "Hacker News · 24h最热"
+          ]
         },
         {
-          "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-          "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-          "published_at": "2026-12-30T22:32:15Z",
-          "site_name": "Zeli",
+          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "published_at": "2027-01-01T00:44:40.666000Z",
+          "site_name": "Buzzing",
           "source": [
+            "www.gnu.org",
             "Hacker News · 24h最热"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": [
+            "Hacker News · 24h最热"
+          ]
+        },
+        {
+          "title": "霸榜GitHub，暴涨 11000+Star！这个AI游戏开发神器火了",
+          "url": "https://mp.weixin.qq.com/s/mC-WIJzs_lADj9df73o7zQ",
+          "published_at": "2027-01-01T00:44:38Z",
+          "site_name": "微信公众号",
+          "source": [
+            "GitHubDaily"
           ],
           "category": "ai",
           "priority": "P2",
@@ -4490,9 +4273,219 @@
           "also_seen_in": []
         },
         {
-          "title": "AI攻击暴露关键基础设施风险后值得关注的3只网络安全股 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
-          "published_at": "2026-12-30T22:22:42.406000Z",
+          "title": "边界、涌现与企业AI应用IAI时代复杂组织架构读书会 第11期",
+          "url": "https://mp.weixin.qq.com/s/2tcw0tmu7sxrmviIuhOtBg",
+          "published_at": "2027-01-01T00:42:06Z",
+          "site_name": "微信公众号",
+          "source": [
+            "集智俱乐部"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "称人类“愚蠢”“傻子”，迟早被“AI巨头敲骨吸髓”，Meta首席Al官Alexan...",
+          "url": "https://mp.weixin.qq.com/s/CZShWKN7Ms2jYizESsTznA",
+          "published_at": "2027-01-01T00:36:09Z",
+          "site_name": "微信公众号",
+          "source": [
+            "华尔街见闻"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "花旗2027网安七大预测：企业被迫交“AI税”，小众软件迎商业化爆发...",
+          "url": "https://mp.weixin.qq.com/s/9c_NI1l4NPs9LBQwhGy2LQ",
+          "published_at": "2027-01-01T00:36:09Z",
+          "site_name": "微信公众号",
+          "source": [
+            "华尔街见闻"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "传Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻..",
+          "url": "https://mp.weixin.qq.com/s/AMaO7O8RT7AGrF8JEWUALw",
+          "published_at": "2027-01-01T00:20:09Z",
+          "site_name": "微信公众号",
+          "source": [
+            "极客公园"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "让Agent住进操作系统，龙蜥想清楚了两件事",
+          "url": "https://mp.weixin.qq.com/s/nW0lx_yph03QwHrBaqJ6Mg",
+          "published_at": "2027-01-01T00:02:46Z",
+          "site_name": "微信公众号",
+          "source": [
+            "InfoQ"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "以 Agentic Infra 技术实践支撑词元工厂持续演进",
+          "url": "https://mp.weixin.qq.com/s/Klpa9lHobJjntio9IxqkWA",
+          "published_at": "2027-01-01T00:02:46Z",
+          "site_name": "微信公众号",
+          "source": [
+            "InfoQ"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "一个Agent跑通之后，企业靠什么把智能变成生产力?",
+          "url": "https://mp.weixin.qq.com/s/5Q1M_mFPqdpM3oKNndkVLQ",
+          "published_at": "2027-01-01T00:02:46Z",
+          "site_name": "微信公众号",
+          "source": [
+            "InfoQ"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "建议定期检查一下自己的\r\n ~/.agents/skills\r\n ~/.claude/skills\r\n~/.codex/skills\r\n\r\n一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上...",
+          "url": "https://x.com/dotey/status/2138787146429288904",
+          "published_at": "2026-12-31T23:59:27Z",
+          "site_name": "OPML RSS",
+          "source": [
+            "宝玉(@dotey)"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Grok蒸馏被抓包？马斯克和达里奥上演AI「无间道」",
+          "url": "https://mp.weixin.qq.com/s/r2v6k5XP-qLJZwWMyC91Jg",
+          "published_at": "2026-12-31T23:54:34Z",
+          "site_name": "微信公众号",
+          "source": [
+            "爱范儿"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "深度Ⅰ「安娜」绝非受害者，她是AI垄断知识的帮凶",
+          "url": "https://mp.weixin.qq.com/s/OqhxZfPafHY9gUgX0HGTIw",
+          "published_at": "2026-12-31T23:54:34Z",
+          "site_name": "微信公众号",
+          "source": [
+            "爱范儿"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "如何用AgentSwarm在20天内迭代 70 个模型版本",
+          "url": "https://mp.weixin.qq.com/s/zFC7vJWusP-u8x37OdU7iw",
+          "published_at": "2026-12-31T23:52:47Z",
+          "site_name": "微信公众号",
+          "source": [
+            "阿里云开发者"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "2026 写作回顾：我对AI的关注点是怎么变化的?",
+          "url": "https://mp.weixin.qq.com/s/-xQSAi-AjXr4_U9gLu5aeg",
+          "published_at": "2026-12-31T23:51:06Z",
+          "site_name": "微信公众号",
+          "source": [
+            "玉树芝兰"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "追问2026：我们和AI如何相处？这里有36份答案",
+          "url": "https://mp.weixin.qq.com/s/X1e53-iLzONq4PG0m0g1qg",
+          "published_at": "2026-12-31T23:42:12Z",
+          "site_name": "微信公众号",
+          "source": [
+            "DeepTech深科技"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "美政府五部门联合声明：AI开始威胁现行密码体系，部分算法将提前...",
+          "url": "https://mp.weixin.qq.com/s/0m-GONv3CKr9i9cr4yEH4Q",
+          "published_at": "2026-12-31T23:42:12Z",
+          "site_name": "微信公众号",
+          "source": [
+            "DeepTech深科技"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "2027年AI芯片展望：谷歌产量或追平英伟达，OpenAl迎来百亿美元采...",
+          "url": "https://mp.weixin.qq.com/s/woNl1m-Uqw3sXY6Ty4zV6Q",
+          "published_at": "2026-12-31T23:42:12Z",
+          "site_name": "微信公众号",
+          "source": [
+            "DeepTech深科技"
+          ],
+          "category": "ai",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Anthropic 首席执行官发出严峻的 AI 警告，黑客威胁已波及 3 家企业 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-delivers-stark-ai-132601336.html",
+          "published_at": "2026-12-31T23:40:50.578000Z",
           "site_name": "Buzzing",
           "source": [
             "finance.yahoo.com"
@@ -4502,58 +4495,13 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
-          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
-          "published_at": "2026-12-30T22:22:42.388000Z",
-          "site_name": "TechURLs",
-          "source": [
-            "Business Insider",
-            "www.businessinsider.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": [
-            "www.businessinsider.com"
-          ]
-        },
-        {
-          "title": "报道称，Elon Musk 的 SpaceX 被发现使用竞争对手的 AI 模型训练 Grok - Forbes",
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says",
-          "published_at": "2026-12-30T22:06:40.623000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.forbes.com"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Meta AI 负责人为在私人活动中使用侮辱性词语道歉 - PBS",
-          "url": "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event",
-          "published_at": "2026-12-30T22:06:40.616000Z",
-          "site_name": "Buzzing",
-          "source": [
-            "www.pbs.org"
-          ],
-          "category": "ai",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "6e8a0dd912d8806f",
-      "etag": "\"6b35a710-79e54\"",
-      "last_modified": "Thu, 31 Dec 2026 00:51:28 GMT"
+      "etag": "\"6b37310a-71112\"",
+      "last_modified": "Fri, 01 Jan 2027 04:52:26 GMT"
     },
     "GitHub Releases · LangChain": {
       "items": [
@@ -4759,7 +4707,7 @@
         }
       ],
       "fetched_at": "2026-12-29T22:07:22.649891+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "bbfaca93c3615337",
       "etag": "W/\"a6d6d773b29b725c488af693c87b1a74\""
     },
@@ -4977,7 +4925,7 @@
         }
       ],
       "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "99e358fe532ee3b9",
       "etag": "W/\"996b390490067549aac98c1949b6cd1a\""
     },
@@ -5051,9 +4999,9 @@
     "Lobsters": {
       "items": [
         {
-          "title": "Multistep Machines",
-          "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines",
-          "published_at": "2026-12-31T03:00:43Z",
+          "title": "Solving Advent of Code “Amplification Circuit” in Co",
+          "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit",
+          "published_at": "2027-01-01T11:47:46Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5065,9 +5013,9 @@
           "also_seen_in": []
         },
         {
-          "title": "Introduction to Hyperdimensional Computing with Gistish",
-          "url": "https://alexalejandre.com/programming/lisp/gistish-intro",
-          "published_at": "2026-12-31T02:27:41Z",
+          "title": "What are you doing this weekend?",
+          "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+          "published_at": "2027-01-01T11:16:13Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5079,9 +5027,9 @@
           "also_seen_in": []
         },
         {
-          "title": "What's under VLC's Santa Hat?",
-          "url": "https://priyavr.at/blog/vlc-santa-hat",
-          "published_at": "2026-12-31T01:31:20Z",
+          "title": "How software development lost its way, and how we can continue to make serious software",
+          "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software",
+          "published_at": "2027-01-01T08:33:43Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5093,9 +5041,261 @@
           "also_seen_in": []
         },
         {
-          "title": "Cryptographic Algorithm Transitions",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions",
-          "published_at": "2026-12-31T00:47:14Z",
+          "title": "Keeping SSH keys off my laptop",
+          "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop",
+          "published_at": "2027-01-01T08:25:07Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Supporting UTF-16/32 in ClickHouse",
+          "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+          "published_at": "2027-01-01T06:57:35Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Cookies refreshed: RFC 10025",
+          "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025",
+          "published_at": "2027-01-01T00:34:36Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Meta: Should Lobsters allow LaTeX in comments?",
+          "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+          "published_at": "2026-12-31T23:56:15Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "The Mac I Want is Linux",
+          "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux",
+          "published_at": "2026-12-31T22:35:04Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Contributing to Firefox in 2026",
+          "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox",
+          "published_at": "2026-12-31T21:55:45Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+          "url": "https://zyghost.com/articles/expert-witness.html",
+          "published_at": "2026-12-31T20:13:39Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+          "url": "https://orlp.net/blog/anchorsort",
+          "published_at": "2026-12-31T19:55:40Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Ruby 4.1 changes",
+          "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+          "published_at": "2026-12-31T18:26:15Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Building a tiny proof checker",
+          "url": "https://bernsteinbear.com/blog/tiny-proof",
+          "published_at": "2026-12-31T17:51:55Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+          "published_at": "2026-12-31T16:59:06Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "published_at": "2026-12-31T16:52:31Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+          "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+          "published_at": "2026-12-31T16:48:41Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Sysadmins: Just use RSA-4096 and stop caring",
+          "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+          "published_at": "2026-12-31T16:04:45Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Maybe We're All A Bit Liable?",
+          "url": "https://leejo.github.io/2026/12/31/liability",
+          "published_at": "2026-12-31T14:24:59Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "I send HTML email, and you probably should, too",
+          "url": "https://roblillack.net/write-html-email",
+          "published_at": "2026-12-31T13:38:29Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Lobsters Interview with Doug Moen",
+          "url": "https://alexalejandre.com/interviews/doug-moen",
+          "published_at": "2026-12-31T10:02:48Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "published_at": "2026-12-31T07:19:44Z",
+          "site_name": "Lobsters",
+          "source": [
+            "Lobsters"
+          ],
+          "category": "community",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "permacomputing 101 (2025)",
+          "url": "https://100r.co/site/permacomputing_101.html",
+          "published_at": "2026-12-31T07:19:40Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5121,93 +5321,9 @@
           "also_seen_in": []
         },
         {
-          "title": "TinyGo on a Macintosh Plus",
-          "url": "https://dave.cheney.net/tinygo-m68k",
-          "published_at": "2026-12-30T23:12:33Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
           "title": "How to install Anubis on SteamOS",
           "url": "https://xeiaso.net/blog/2026/anubis-steam-deck",
           "published_at": "2026-12-30T23:09:34Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Drawing 2D SDFs as if they were vector shapes",
-          "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes",
-          "published_at": "2026-12-30T22:52:05Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Fonts can do WHAT?",
-          "url": "https://techiavellian.com/fonts-can-do-what",
-          "published_at": "2026-12-30T17:38:27Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
-          "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
-          "published_at": "2026-12-30T17:33:10Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
-          "url": "https://tomekw.com/clojure-licensing-gaps",
-          "published_at": "2026-12-30T15:06:20Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "London meetup - 24th Jan 2027",
-          "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
-          "published_at": "2026-12-30T14:19:12Z",
           "site_name": "Lobsters",
           "source": [
             "Lobsters"
@@ -5231,181 +5347,13 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
-          "url": "https://kol-ot.org/en",
-          "published_at": "2026-12-30T12:10:24Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Upgrading SSH keys",
-          "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys",
-          "published_at": "2026-12-30T12:03:40Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "The story of my reward check from Don Knuth",
-          "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
-          "published_at": "2026-12-30T10:58:40Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Why I love Julia",
-          "url": "https://blog.ofdisorder.de/blogs/006.html",
-          "published_at": "2026-12-30T08:26:57Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
-          "url": "https://pentester.ca/blog/troomi",
-          "published_at": "2026-12-30T06:40:17Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "String operations are evil (2025)",
-          "url": "https://boppreh.com/strings",
-          "published_at": "2026-12-30T03:20:37Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "File descriptors with strings attached",
-          "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37",
-          "published_at": "2026-12-30T02:08:21Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "I'm Leaving GitHub, Personally",
-          "url": "https://matthewsanabria.com/posts/leaving-github-personally",
-          "published_at": "2026-12-30T01:32:46Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "glibc local privilege escalation bug",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-          "published_at": "2026-12-29T20:41:35Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "niri v26.12 released",
-          "url": "https://mastodon.online/@YaLTeR/117870110467920545",
-          "published_at": "2026-12-29T17:00:23Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "The next wave of software innovation will come from removing layers",
-          "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-          "published_at": "2026-12-29T15:20:08Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "Why is everyone excited to be unemployed?",
-          "url": "https://foal.neocities.org/post/llm_programming",
-          "published_at": "2026-12-29T10:21:24Z",
-          "site_name": "Lobsters",
-          "source": [
-            "Lobsters"
-          ],
-          "category": "community",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "543366e477095d2d",
-      "etag": "\"dnyopc86ryuh-cd7\"",
-      "last_modified": "Thu, 31 Dec 2026 05:55:24 GMT"
+      "etag": "\"dnzrrxfde0h5-16wp\"",
+      "last_modified": "Fri, 01 Jan 2027 12:32:31 GMT"
     },
     "OpenAI News": {
       "items": [
@@ -6110,8 +6058,8 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "d48a00c0f16df136"
     },
     "Google Developers Blog": {
@@ -6397,12 +6345,26 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "f3d360c8e952cc69"
     },
     "AWS Machine Learning Blog": {
       "items": [
+        {
+          "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+          "published_at": "2026-12-31T17:56:15Z",
+          "site_name": "AWS Machine Learning",
+          "source": [
+            "AWS Machine Learning Blog"
+          ],
+          "category": "ai",
+          "priority": "P1",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
         {
           "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
           "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
@@ -6668,26 +6630,12 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-          "published_at": "2026-12-22T16:48:34Z",
-          "site_name": "AWS Machine Learning",
-          "source": [
-            "AWS Machine Learning Blog"
-          ],
-          "category": "ai",
-          "priority": "P1",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "c02e7df21eebe513",
-      "last_modified": "Wed, 30 Dec 2026 23:33:24 GMT"
+      "last_modified": "Thu, 31 Dec 2026 22:04:38 GMT"
     },
     "NVIDIA Developer Blog": {
       "items": [
@@ -7113,7 +7061,7 @@
         }
       ],
       "fetched_at": "2026-12-22T19:03:52.624856+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "99054d1ca9d8add0",
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
       "last_modified": "Mon, 21 Dec 2026 21:03:59 GMT"
@@ -7401,8 +7349,8 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "977709218bb0c815",
       "last_modified": "Tue, 27 Oct 2026 19:27:28 GMT"
     },
@@ -7549,14 +7497,42 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "3c54010710f1f90f",
       "etag": "\"cc79f92abb5e4b54e17655847d3e0b25\"",
       "last_modified": "Mon, 30 Nov 2026 20:55:27 GMT"
     },
     "Stack Overflow Blog": {
       "items": [
+        {
+          "title": "Engineering coffee orders over GraphQL",
+          "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql",
+          "published_at": "2027-01-01T05:40:00Z",
+          "site_name": "Stack Overflow Blog",
+          "source": [
+            "Stack Overflow Blog"
+          ],
+          "category": "engineering",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
+        {
+          "title": "Why demand for code is infinite: How AI creates more developer jobs",
+          "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs",
+          "published_at": "2026-12-31T15:00:00Z",
+          "site_name": "Stack Overflow Blog",
+          "source": [
+            "Stack Overflow Blog"
+          ],
+          "category": "engineering",
+          "priority": "P2",
+          "tags": [],
+          "metadata": {},
+          "also_seen_in": []
+        },
         {
           "title": "Building shared coding guidelines for AI (and people too)",
           "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too",
@@ -8088,40 +8064,12 @@
           "tags": [],
           "metadata": {},
           "also_seen_in": []
-        },
-        {
-          "title": "Chaos, then control: the maturity model most AI rollouts skip over",
-          "url": "https://stackoverflow.blog/2026/11/19/chaos-then-control",
-          "published_at": "2026-11-19T08:40:00Z",
-          "site_name": "Stack Overflow Blog",
-          "source": [
-            "Stack Overflow Blog"
-          ],
-          "category": "engineering",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
-        },
-        {
-          "title": "The pioneering coding tricks that built Doom and Quake",
-          "url": "https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake",
-          "published_at": "2026-11-17T08:40:00Z",
-          "site_name": "Stack Overflow Blog",
-          "source": [
-            "Stack Overflow Blog"
-          ],
-          "category": "engineering",
-          "priority": "P2",
-          "tags": [],
-          "metadata": {},
-          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "116c6c56b6b65f7e",
-      "etag": "\"8f70ab2dcce8f08222668ff1711e78da-ssl\""
+      "etag": "\"38ae6e4b6fcc8bf809073c5e6f1c93fe-ssl\""
     },
     "OSV.dev": {
       "items": [
@@ -8876,12 +8824,38 @@
           "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "b568b17dd33f8972"
     },
     "CISA KEV": {
       "items": [
+        {
+          "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+          "published_at": "2026-12-31T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2026-160777",
+            "aliases": [
+              "CVE-2026-160777"
+            ],
+            "vendor": "Halo Service Solutions",
+            "product": "HaloPSA",
+            "due_date": "2027-01-03",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
         {
           "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
@@ -9429,266 +9403,6 @@
           "also_seen_in": []
         },
         {
-          "title": "Acronis Backup Improper Authorization Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-152070",
-            "aliases": [
-              "CVE-2026-152070"
-            ],
-            "vendor": "Acronis",
-            "product": "Acronis Backup",
-            "due_date": "2027-01-01",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Acronis Backup OS Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-152079",
-            "aliases": [
-              "CVE-2026-152079"
-            ],
-            "vendor": "Acronis",
-            "product": "Acronis Backup",
-            "due_date": "2027-01-01",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab OS Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-146888",
-            "aliases": [
-              "CVE-2026-146888"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-146879",
-            "aliases": [
-              "CVE-2026-146879"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-146868",
-            "aliases": [
-              "CVE-2026-146868"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab and MiVoice",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab OS Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-146859",
-            "aliases": [
-              "CVE-2026-146859"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab SQL Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-146857",
-            "aliases": [
-              "CVE-2026-146857"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-155117",
-            "aliases": [
-              "CVE-2026-155117"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-155111",
-            "aliases": [
-              "CVE-2026-155111"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
-          "title": "Mitel MiCollab OS Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112",
-          "published_at": "2026-12-18T00:00:00Z",
-          "site_name": "CISA",
-          "source": [
-            "CISA KEV"
-          ],
-          "category": "security",
-          "priority": "P0",
-          "tags": [
-            "security",
-            "known-exploited"
-          ],
-          "metadata": {
-            "id": "CVE-2026-155112",
-            "aliases": [
-              "CVE-2026-155112"
-            ],
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "due_date": "2026-12-21",
-            "known_ransomware": "Unknown"
-          },
-          "also_seen_in": []
-        },
-        {
           "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097",
           "published_at": "2026-12-11T00:00:00Z",
@@ -9921,13 +9635,91 @@
             "known_ransomware": "Known"
           },
           "also_seen_in": []
+        },
+        {
+          "title": "DrayTek Multiple Vigor Routers OS Command Injection Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15415",
+          "published_at": "2024-09-30T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2020-15415",
+            "aliases": [
+              "CVE-2020-15415"
+            ],
+            "vendor": "DrayTek",
+            "product": "Multiple Vigor Routers",
+            "due_date": "2024-10-21",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "System Information Library for Node.JS Command Injection",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2021-21315",
+          "published_at": "2022-01-18T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2021-21315",
+            "aliases": [
+              "CVE-2021-21315"
+            ],
+            "vendor": "Npm package",
+            "product": "System Information Library for Node.JS",
+            "due_date": "2022-02-01",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
+        },
+        {
+          "title": "Docker Desktop Community Edition Privilege Escalation Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2019-15752",
+          "published_at": "2021-11-03T00:00:00Z",
+          "site_name": "CISA",
+          "source": [
+            "CISA KEV"
+          ],
+          "category": "security",
+          "priority": "P0",
+          "tags": [
+            "security",
+            "known-exploited"
+          ],
+          "metadata": {
+            "id": "CVE-2019-15752",
+            "aliases": [
+              "CVE-2019-15752"
+            ],
+            "vendor": "Docker",
+            "product": "Desktop Community Edition",
+            "due_date": "2022-05-03",
+            "known_ransomware": "Unknown"
+          },
+          "also_seen_in": []
         }
       ],
-      "fetched_at": "2026-12-31T05:57:08.481247+00:00",
-      "checked_at": "2026-12-31T05:57:08.481247+00:00",
+      "fetched_at": "2027-01-01T12:33:03.524155+00:00",
+      "checked_at": "2027-01-01T12:33:03.524155+00:00",
       "config_hash": "62cebf61d5a8b1d0",
-      "etag": "\"1f2039-663dbdfe66958\"",
-      "last_modified": "Wed, 30 Dec 2026 15:51:05 GMT"
+      "etag": "\"1f282f-663f01ea975b8\"",
+      "last_modified": "Thu, 31 Dec 2026 16:00:17 GMT"
     }
   },
   "schema_version": 2
